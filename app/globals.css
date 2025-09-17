@@ -24,3 +24,21 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer base {
+  /* p {
+    @apply text-lg text-green-500
+  } */
+}
+
+@layer components {
+  /* .header-primary {
+    @apply mt-8 text-purple-700
+  }
+  .button {
+    @apply mt-8 text-blue-700
+  }
+  .card {
+    @apply border-amber-500 border-2
+  } */
+}

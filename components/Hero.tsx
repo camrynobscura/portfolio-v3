@@ -11,9 +11,11 @@ export const Hero = () => {
           src="/placeholder-image.jpg"
           width={0}
           height={0}
-          layout="responsive"
+          sizes="100dvw"
+          style={{ width: '100%', height: 'auto' }}
           alt="Photo of Camryn Pearson"
         ></Image>
+
       </div>
 
       {/* intro text */}

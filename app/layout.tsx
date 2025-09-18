@@ -25,7 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className="flex justify-center"
+        className="flex flex-col justify-center items-center *:border *:border-sky-700 pb-200"
       >
         {children}
       </body>

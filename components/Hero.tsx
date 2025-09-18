@@ -7,12 +7,11 @@ export const Hero = () => {
 
       {/* hero image */}
       <div className='sm:basis-1/2 pb-6 sm:pb:0 sm:pr-3'>
-        <Image className='object-contain'
+        <Image
           src="/placeholder-image.jpg"
-          width={200}
-          height={200}
+          width={0}
+          height={0}
           layout="responsive"
-          sizes="(max-width: 300px) 100vw, 700px"
           alt="Photo of Camryn Pearson"
         ></Image>
       </div>
@@ -36,14 +35,20 @@ export const Hero = () => {
           <p>Based In: Brooklyn, NY</p>
         </div>
 
-        <div className='flex'>
+        <div className='flex [&_p]:mb-2'>
           <div className='basis-1/2'>
-            <p><a href=""><span className='link-underline link-underline-black'>Contact</span> ↗</a></p>
-            <p><a href=""><span className='link-underline link-underline-black'>Resume</span> ↗</a></p>
+
+            <p><a className='group hover-underline-outer' href=""><span className='hover-underline-inner'>Contact</span> ↗</a></p>
+
+            <p><a className='group hover-underline-outer' href=""><span className='hover-underline-inner'>Resume</span> ↗</a></p>
+
           </div>
           <div className='basis-1/2'>
-            <p><a href=""><span className='link-underline link-underline-black'>Linkedin</span> ↗</a></p>
-            <p><a href=""><span className='link-underline link-underline-black'>Github</span> ↗</a></p>
+
+            <p><a className='group hover-underline-outer' href=""><span className='hover-underline-inner'>Linkedin</span> ↗</a></p>
+
+            <p><a className='group hover-underline-outer' href=""><span className='hover-underline-inner'>Github</span> ↗</a></p>
+
           </div>
         </div>
       </div>

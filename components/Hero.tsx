@@ -1,7 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 
-export const Hero = () => {
+const Hero = () => {
   return (
     <section className='max-w-4xl min-h-dvh flex flex-col sm:flex-row sm:items-center p-6'>
 
@@ -29,7 +29,7 @@ export const Hero = () => {
           <p>
             I&apos;m a software engineer specializing in building (and occasionally designing) exceptional digital experiences. Currently, I&apos;m focused on building accessible, human-centered products at Upstatement. I just like making websites. I live in Brooklyn.
           </p>
-          <p>I like to work in Javascript/Typescript, React/Next.js, CSS/SCSS/Tailwind, Postgres, and Python. Check out what I&apos;ve made with these technologies below.</p>
+          <p>I enjoy working in Javascript/Typescript, React, Next.js, CSS/SCSS/Tailwind, Postgres, and Python. Check out what I&apos;ve made with these technologies below.</p>
         </div>
 
         <div>
@@ -57,3 +57,5 @@ export const Hero = () => {
     </section>
   )
 }
+
+export default Hero

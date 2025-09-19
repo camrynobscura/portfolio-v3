@@ -48,7 +48,7 @@ export const experience: myExperience[] = [
     link: "https://www.smiletrain.org",
     position: "Student",
     content: [
-      "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
+      "Immersive 4-month fullstack software development bootcamp focused on Javascript, Node, React, Redux, Express, and PostgreSQL.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
       "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs."
     ]

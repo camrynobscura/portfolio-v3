@@ -17,12 +17,24 @@ export const personalLinks = {
   resume: 'www.'
 }
 
-export const experience = [
+interface myExperience {
+  name: string;
+  value: string;
+  time: string;
+  link: string;
+  position: string;
+  technologies?: string[];
+  content: string[];
+}
+
+export const experience: myExperience[] = [
   {
     name: "Smile Train",
     value: "Smile Train",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Frontend Developer",
+    technologies: ["React", "CSS/SCSS", 'HTML'],
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
@@ -34,6 +46,7 @@ export const experience = [
     value: "Grace Hopper Academy",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Student",
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
@@ -45,6 +58,7 @@ export const experience = [
     value: "Human Rights Watch",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Student",
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
@@ -56,6 +70,7 @@ export const experience = [
     value: "University of Toronto",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Student",
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
@@ -67,6 +82,7 @@ export const experience = [
     value: "ICRI",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Student",
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
@@ -78,6 +94,7 @@ export const experience = [
     value: "UC Davis",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
+    position: "Student",
     content: [
       "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",

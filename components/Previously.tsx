@@ -6,9 +6,15 @@ const Previously = () => {
   return (
     <section className='max-w-4xl flex flex-col p-6'>
       {/* Header */}
-      <div>
-        <h2>Previously</h2>
+      <div className='relative flex py-5 items-center'>
+        <h2 className='pr-4'>Previously</h2>
+        <div className="flex-grow border-t border-2 border-foreground"></div>
       </div>
+
+      {/* <div className='relative flex py-5 items-center'>
+        <h2 className='pr-2'>Previously</h2>
+        <div className="flex-grow border-t border-2 border-foreground"></div>
+      </div> */}
 
       {/* Content */}
       <div>
@@ -19,29 +25,38 @@ const Previously = () => {
           className="flex sm:flex-row items-start justify-center "
         >
 
-          <TabsList className="flex sm:flex-col flex-wrap justify-evenly sm:items-end h-auto sm:basis-1/4">
+          <TabsList className="flex sm:flex-col flex-wrap sm:items-end h-auto sm:basis-1/4">
             {tabs.map((tab) => (
-              <TabsTrigger key={tab.value} value={tab.value} className="">
+              <TabsTrigger key={tab.value} value={tab.value} className="basis-3xs sm:basis-full">
                 {tab.name}
               </TabsTrigger>
             ))}
           </TabsList>
 
-          <div className="flex items-center justify-center font-medium text-muted-foreground sm:basis-3/4">
-            {tabs.map((tab) => (
+          <div className="flex items-center justify-center font-medium text-muted-foreground sm:basis-3/4 sm:pl-4 sm:pt-[7px]">
+            {tabs.map(({ value, time, link, content, name, position, technologies }) => (
               <TabsContent
-                key={tab.value}
-                value={tab.value}
+                key={value}
+                value={value}
                 className="">
-                <h4>{tab.time}</h4>
-                <h3>Frontend Developer at <a href={tab.link}>{tab.name}</a></h3>
-                <ul>
-                  {tab.content.map((item, i) => (
+                <h4 className='mb-0'>{time}</h4>
+                <h3 className='mb-4'>{position} at <a href={link}>{name}</a></h3>
+                <ul className='*:mb-4 *:last:mb-0 list-disc list-inside'>
+                  {content.map((item, i) => (
                     <li key={i} className="">
                       {item}
                     </li>
                   ))}
                 </ul>
+
+               {technologies && <ul className='flex'>
+                  {technologies.map((item: string, i: number) => (
+                    <li key={i} className="technology-pill">
+                      {item}
+                    </li>
+                  ))}
+                </ul>}
+
               </TabsContent>
             ))}
           </div>

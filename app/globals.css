@@ -3,6 +3,7 @@
 :root {
   --background: #262926;
   --foreground: #d8d8d8;
+  /* --primary: #98567c; */
 }
 
 @theme {
@@ -57,7 +58,7 @@ body {
     @apply underline decoration-primary decoration-2 underline-offset-7 pb-1 bg-left-bottom bg-gradient-to-r from-primary to-primary bg-[length:0%_3px] bg-no-repeat group-hover:bg-[length:100%_3px] transition-all duration-400 ease-out;
   }
   .technology-pill {
-    @apply border-2 rounded-lg py-1 px-2.5 mx-2 mt-4 first-of-type:ml-0 last-of-type:mr-0 text-sm bg-primary/8
+    @apply border-2 rounded-lg py-1 px-2.5 mr-2 last-of-type:mr-0 text-sm bg-primary text-background font-bold
   }
 }
 
@@ -70,3 +71,7 @@ body {
 button[data-state="active"] {
   @apply bg-primary text-background
 }
+/*
+* {
+  border: red 1px solid;
+} */

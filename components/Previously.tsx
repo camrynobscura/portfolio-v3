@@ -49,7 +49,7 @@ const Previously = () => {
                   ))}
                 </ul>
 
-               {technologies && <ul className='flex'>
+               {technologies && <ul className='flex mt-6'>
                   {technologies.map((item: string, i: number) => (
                     <li key={i} className="technology-pill">
                       {item}

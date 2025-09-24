@@ -1,19 +1,9 @@
-export const projects = [
-  {
-    id: 1,
-    title: 'Codelingo',
-    description: 'hello',
-    technologies: ['React', 'CSS/SCSS', 'Postgres'],
-    img: '/p1.jpeg'
-  }
-]
-
 export const blogPosts = []
 
 export const personalLinks = {
-  github: 'www.',
-  linkedin: 'www.',
-  email: 'www.',
+  github: 'https://github.com/camrynobscura',
+  linkedin: 'https://www.linkedin.com/in/camrynpearson/',
+  email: 'camrynpearson@gmail.com',
   resume: 'www.'
 }
 
@@ -100,5 +90,46 @@ export const experience: myExperience[] = [
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
       "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs."
     ]
+  },
+];
+
+interface projectsItems {
+  name: string;
+  description: string;
+  demo?: string;
+  article?: string;
+  source?: string;
+  technologies: string[];
+  img: string;
+}
+
+export const projectItems: projectsItems[] = [
+  {
+    name: "Smile Train Annual Report",
+    description:
+      "I designed and built Smile Train’s 2023 Annual Report, working with a stakeholders across the organization to inform design decisions.",
+    demo: "link",
+    article: "link",
+    source: "https://annualreport.smiletrain.org/2022",
+    technologies: ["React", "Figma", "SCSS"],
+    img: "/project01.jpeg",
+  },
+  {
+    name: "Codelingo",
+    description:
+      "Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript. Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript.",
+    demo: "link",
+    article: "link",
+    source: "link",
+    technologies: ["Express", "Firebase", "React", "Postgres"],
+    img: "/codeLingoDesktop.png",
+  },
+  {
+    name: "Grand Slam Weather Analysis",
+    description:
+      "I designed and built Smile Train’s 2023 Annual Report, working with a number of",
+    source: "link",
+    technologies: ["React", "Figma", "SCSS"],
+    img: "/project01.jpeg",
   },
 ];

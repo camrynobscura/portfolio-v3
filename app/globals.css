@@ -1,21 +1,32 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 :root {
-  --background: #262926;
+  --background: #262926ff;
   --foreground: #d8d8d8;
-  /* --primary: #98567c; */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* font-family: Arial, Helvetica, sans-serif; */
+  font-family: monospace;
 }
 
 @theme {
-  --color-primary: oklch(0.72 0.11 178);
+  --color-primary: rgba(235, 164, 207, 1);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* --font-sans: var(--font-geist-sans); */
+  /* --font-mono: var(--font-geist-mono); */
 }
 
-@theme inline {
+/* @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+} */
 
 /*
 @media (prefers-color-scheme: dark) {
@@ -25,28 +36,21 @@
   }
 } */
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  /* font-family: Arial, Helvetica, sans-serif; */
-  font-family: monospace;
-}
-
 @layer base {
   p {
     @apply text-base;
   }
   li {
-    @apply text-base
+    @apply text-base;
   }
   h1 {
-    @apply text-3xl font-[Helvetica] text-primary;
+    @apply text-primary font-[Helvetica] text-3xl;
   }
   h2 {
-    @apply text-2xl font-[Helvetica] text-primary;
+    @apply text-primary font-[Helvetica] text-2xl;
   }
   h3 {
-    @apply text-xl font-[Helvetica] text-foreground;
+    @apply text-foreground font-[Helvetica] text-xl;
   }
 }
 
@@ -55,23 +59,23 @@ body {
     @apply transition-all duration-300 ease-in-out;
   }
   .hover-underline-inner {
-    @apply underline decoration-primary decoration-2 underline-offset-7 pb-1 bg-left-bottom bg-gradient-to-r from-primary to-primary bg-[length:0%_3px] bg-no-repeat group-hover:bg-[length:100%_3px] transition-all duration-400 ease-out;
+    @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-400 ease-out group-hover:bg-[length:100%_3px];
   }
   .technology-pill {
-    @apply border-2 rounded-lg py-1 px-2.5 mr-2 last-of-type:mr-0 text-sm bg-primary text-background font-bold
+    @apply bg-primary text-background mr-2 rounded-lg border-2 px-2.5 py-1 text-sm font-bold last-of-type:mr-0;
   }
 }
 
 @layer components {
   .card {
-    @apply border-amber-500 border-2;
+    @apply border-2 border-amber-500;
   }
 }
 
 button[data-state="active"] {
-  @apply bg-primary text-background
+  @apply bg-primary text-background;
 }
-/*
-* {
+
+/* * {
   border: red 1px solid;
 } */

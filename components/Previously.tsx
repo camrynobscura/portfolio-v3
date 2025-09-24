@@ -1,15 +1,13 @@
 import React from 'react'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { experience as tabs } from '@/data/data';
+import SeparatorHeader from './SeparatorHeader';
 
 const Previously = () => {
   return (
     <section className='max-w-4xl flex flex-col p-6'>
       {/* Header */}
-      <div className='relative flex py-5 items-center'>
-        <h2 className='pr-4'>Previously</h2>
-        <div className="flex-grow border-t border-2 border-foreground"></div>
-      </div>
+      <SeparatorHeader title={'Previously'} />
 
       {/* <div className='relative flex py-5 items-center'>
         <h2 className='pr-2'>Previously</h2>

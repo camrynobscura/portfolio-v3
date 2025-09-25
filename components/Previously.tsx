@@ -5,7 +5,7 @@ import SeparatorHeader from './SeparatorHeader';
 
 const Previously = () => {
   return (
-    <section className='max-w-4xl flex flex-col p-6'>
+    <section className='non-hero-section'>
       {/* Header */}
       <SeparatorHeader title={'Previously'} />
 
@@ -25,7 +25,7 @@ const Previously = () => {
 
           <TabsList className="flex sm:flex-col flex-wrap sm:items-end h-auto sm:basis-1/4">
             {tabs.map((tab) => (
-              <TabsTrigger key={tab.value} value={tab.value} className="basis-3xs m-1 sm:basis-full cursor-pointer hover:border hover:border-primary hover:bg-primary hover:text-background">
+              <TabsTrigger key={tab.value} value={tab.value} className="basis-3xs sm:basis-full cursor-pointer hover:border hover:border-primary hover:bg-primary hover:text-background">
                 {tab.name}
               </TabsTrigger>
             ))}
@@ -38,7 +38,7 @@ const Previously = () => {
                 value={value}
                 className="">
                 <h4 className='mb-0'>{time}</h4>
-                <h3 className='mb-4 hover-underline-outer group'>{position} at <span className='hover-underline-inner'><a href={link}>{name}</a></span></h3>
+                <h3 className='mb-4'>{position} at <a className='hover-underline-outer group' href={link}><span className='hover-underline-inner'>{name}</span></a></h3>
                 <ul className='*:mb-4 *:last:mb-0 list-disc list-inside'>
                   {content.map((item, i) => (
                     <li key={i} className="">

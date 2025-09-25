@@ -3,8 +3,8 @@ export const blogPosts = []
 export const personalLinks = {
   github: 'https://github.com/camrynobscura',
   linkedin: 'https://www.linkedin.com/in/camrynpearson/',
-  email: 'camrynpearson@gmail.com',
-  resume: 'www.'
+  email: 'mailto:camrynpearson@gmail.com',
+  resume: '/Camryn_Pearson_Resume.pdf'
 }
 
 interface myExperience {
@@ -117,7 +117,7 @@ export const projectItems: projectsItems[] = [
   {
     name: "Codelingo",
     description:
-      "Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript. Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript.",
+      "Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript. Collaborated with 4-person team to build an app (React, Reduct, Google Firebase)",
     demo: "link",
     article: "link",
     source: "link",
@@ -129,7 +129,7 @@ export const projectItems: projectsItems[] = [
     description:
       "I designed and built Smile Train’s 2023 Annual Report, working with a number of",
     source: "link",
-    technologies: ["React", "Figma", "SCSS"],
+    technologies: ["React", "Figma", "SCSS", "React", "Figma", "SCSS", "React", "Figma", "SCSS"],
     img: "/project01.jpeg",
   },
 ];

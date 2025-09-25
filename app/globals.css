@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #262926ff;
+  --background: #1f231fff;
+  /* --background: #ad9696ff; */
+
   --foreground: #d8d8d8;
 }
 
@@ -13,7 +15,7 @@ body {
 }
 
 @theme {
-  --color-primary: rgba(235, 164, 207, 1);
+  --color-primary: rgba(211, 120, 138, 1);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
@@ -27,6 +29,7 @@ body {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 } */
+
 
 /*
 @media (prefers-color-scheme: dark) {
@@ -52,6 +55,12 @@ body {
   h3 {
     @apply text-foreground font-[Helvetica] text-xl;
   }
+  .non-hero-section {
+    @apply flex w-full max-w-4xl flex-col p-6;
+  }
+  button[data-state="active"] {
+  @apply bg-primary text-background;
+}
 }
 
 @layer utilities {
@@ -61,21 +70,24 @@ body {
   .hover-underline-inner {
     @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-400 ease-out group-hover:bg-[length:100%_3px];
   }
-  .technology-pill {
-    @apply bg-primary text-background mr-2 rounded-lg border-2 px-2.5 py-1 text-sm font-bold last-of-type:mr-0;
+  /* .technology-pill {
+    @apply bg-primary/40 mr-2 rounded-lg px-4 py-2 text-sm font-bold last-of-type:mr-0;
+  } */
+   .technology-pill {
+    @apply border-1 border-primary mr-2 px-3 py-2 mb-2 text-xs last-of-type:mr-0;
   }
 }
 
-@layer components {
+/* @layer components {
   .card {
     @apply border-2 border-amber-500;
   }
-}
+} */
 
-button[data-state="active"] {
-  @apply bg-primary text-background;
-}
 
-/* * {
+
+
+/*
+* {
   border: red 1px solid;
 } */

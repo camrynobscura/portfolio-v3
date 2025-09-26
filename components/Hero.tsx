@@ -8,7 +8,7 @@ const Hero = () => {
   const { email, github, linkedin, resume } = personalLinks
 
   return (
-    <section className='max-w-4xl min-h-dvh flex flex-col sm:flex-row sm:items-center p-6'>
+    <section className='max-w-4xl min-h-dvh flex flex-col sm:flex-row sm:items-center p-4 sm:p-6'>
 
       {/* hero image */}
       <div className='sm:basis-1/2 pb-6 sm:pb:0 sm:pr-3'>
@@ -47,14 +47,14 @@ const Hero = () => {
 
             <p><a className='group hover-underline-outer' href={email}><span className='hover-underline-inner'>Contact</span> ↗</a></p>
 
-            <p><a className='group hover-underline-outer' href={resume}><span className='hover-underline-inner'>Resume</span> ↗</a></p>
+            <p><a target="_blank" className='group hover-underline-outer' href={resume}><span className='hover-underline-inner'>Resume</span> ↗</a></p>
 
           </div>
           <div className='basis-1/2'>
 
-            <p><a className='group hover-underline-outer' href={linkedin}><span className='hover-underline-inner'>LinkedIn</span> ↗</a></p>
+            <p><a target="_blank" className='group hover-underline-outer' href={linkedin}><span className='hover-underline-inner'>LinkedIn</span> ↗</a></p>
 
-            <p><a className='group hover-underline-outer' href={github}><span className='hover-underline-inner'>Github</span> ↗</a></p>
+            <p><a target="_blank" className='group hover-underline-outer' href={github}><span className='hover-underline-inner'>Github</span> ↗</a></p>
 
           </div>
         </div>

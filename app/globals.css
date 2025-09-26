@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #1f231fff;
+  --background: #181f17ff;
   /* --background: #ad9696ff; */
 
-  --foreground: #d8d8d8;
+  --foreground: #c2c2c2ff;
 }
 
 body {
@@ -15,9 +15,11 @@ body {
 }
 
 @theme {
-  --color-primary: rgba(211, 120, 138, 1);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-primary: rgba(123, 145, 114, 1);
+  --color-project-card: rgba(48, 56, 51, 1);
 
   /* --font-sans: var(--font-geist-sans); */
   /* --font-mono: var(--font-geist-mono); */
@@ -29,7 +31,6 @@ body {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 } */
-
 
 /*
 @media (prefers-color-scheme: dark) {
@@ -47,34 +48,31 @@ body {
     @apply text-base;
   }
   h1 {
-    @apply text-primary font-[Helvetica] text-3xl;
+    @apply text-primary font-[Helvetica] text-4xl;
   }
   h2 {
-    @apply text-primary font-[Helvetica] text-2xl;
+    @apply text-primary font-[Helvetica] text-3xl;
   }
   h3 {
     @apply text-foreground font-[Helvetica] text-xl;
   }
   .non-hero-section {
-    @apply flex w-full max-w-4xl flex-col p-6;
+    @apply flex w-full max-w-4xl flex-col p-4 sm:p-6;
   }
-  button[data-state="active"] {
-  @apply bg-primary text-background;
-}
 }
 
 @layer utilities {
   .hover-underline-outer {
-    @apply transition-all duration-300 ease-in-out;
+    @apply transition-all duration-150 ease-in-out;
   }
   .hover-underline-inner {
-    @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-400 ease-out group-hover:bg-[length:100%_3px];
+    @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-150 ease-out group-hover:bg-[length:100%_3px];
   }
   /* .technology-pill {
     @apply bg-primary/40 mr-2 rounded-lg px-4 py-2 text-sm font-bold last-of-type:mr-0;
   } */
-   .technology-pill {
-    @apply border-1 border-primary mr-2 px-3 py-2 mb-2 text-xs last-of-type:mr-0;
+  .technology-pill {
+    @apply border-primary mr-2 mb-2 border-1 px-3 py-2 text-xs last-of-type:mr-0 tracking-tighter;
   }
 }
 
@@ -84,8 +82,9 @@ body {
   }
 } */
 
-
-
+button[data-state="active"] {
+  @apply bg-foreground text-background border-1 border-foreground;
+}
 
 /*
 * {

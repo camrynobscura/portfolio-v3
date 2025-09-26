@@ -18,19 +18,19 @@ const Footer = () => {
         </p>
 
         <p>
-          <a className="group hover-underline-outer" href={resume}>
+          <a target="_blank" className="group hover-underline-outer" href={resume}>
             <span className="hover-underline-inner">Resume</span> ↗
           </a>
         </p>
 
         <p>
-          <a className="group hover-underline-outer" href={linkedin}>
+          <a target="_blank" className="group hover-underline-outer" href={linkedin}>
             <span className="hover-underline-inner">LinkedIn</span> ↗
           </a>
         </p>
 
         <p>
-          <a className="group hover-underline-outer" href={github}>
+          <a target="_blank" className="group hover-underline-outer" href={github}>
             <span className="hover-underline-inner">Github</span> ↗
           </a>
         </p>

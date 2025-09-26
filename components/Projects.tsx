@@ -40,7 +40,7 @@ const Projects = () => {
             </div>
 
             {/* Text Section */}
-            <div className="bg-foreground/6 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:bg-stone-700/70 sm:p-10 sm:drop-shadow-black/60 sm:drop-shadow-lg">
+            <div className="bg-project-card/75 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:p-10 sm:drop-shadow-black/60 sm:drop-shadow-lg">
               <div className="mb-4">
                 <h3 className="mb-4">{name}</h3>
                 <p>{description}</p>

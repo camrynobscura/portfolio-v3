@@ -17,7 +17,8 @@ const Hero = () => {
           width={0}
           height={0}
           sizes="100dvw"
-          style={{ width: '100%', height: 'auto' }}
+          style={{ width: '100%', height: 'auto'}}
+          // style={{objectFit: "contain"}}
           alt="Photo of Camryn Pearson"
         ></Image>
 

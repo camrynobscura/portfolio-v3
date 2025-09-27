@@ -26,7 +26,7 @@ export const experience: myExperience[] = [
     position: "Frontend Developer",
     technologies: ["Javascript", "CSS/SCSS", "HTML", "React", "Figma", "Tailwind", "Typescript"],
     content: [
-      "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
+      "As the web team's only dedicated frontend developer I designed, coded, and maintained website content on Smile Train's domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
       "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
       "Designed 2023 online annual report using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs.",
     ],
@@ -37,10 +37,10 @@ export const experience: myExperience[] = [
     time: "2018-2019",
     link: "https://www.gracehopper.com/",
     position: "Student",
+    technologies: ["Javascript", "React", "Node.js", "PostgreSQL", "Express", "CSS" ],
     content: [
-      "Immersive 4-month fullstack software development bootcamp focused on Javascript, Node, React, Redux, Express, and PostgreSQL.",
-      "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
-      "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs.",
+      "From 2018 to 2019 I attended the 4-month Grace Hopper fullstack software development bootcamp at Fullstack Academy in NYC. The program focused on Javascript, Node.js, React, Express, and PostgreSQL.",
+      "During the program I built the app Codelingo with a 4-person team--a fullstack app that used quiz games to teach users Javascript. I also worked with a team to build a fullstack e-commerce website with full payment integration using Stripe."
     ],
   },
   {
@@ -50,9 +50,9 @@ export const experience: myExperience[] = [
     link: "https://www.hrw.org/",
     position: "Health & Human Rights Division Intern",
     content: [
-      "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
-      "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
-      "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs.",
+      "Contributed writing, editing, and research to reports on the mining industry in Malawi and the property rights of widows in Zimbabwe.",
+      "Researched climate change and human rights issues in the Arctic for potential HRW report and produced brief summarizing key issues and findings.",
+      "Assisted in drafting advocacy letters to governments and UN agencies.",
     ],
   },
   {
@@ -63,7 +63,7 @@ export const experience: myExperience[] = [
     position: "MGA Student",
     technologies: ["R", "RStudio"],
     content: [
-      "Worked with the City of Toronto of a Graduate Consultant to research and develop 40-page report on potential alternative financing mechanisms for low-carbon resilience initiatives in Toronto.",
+      "Worked with the City of Toronto as a Graduate Consultant to research and develop a 40-page report on potential alternative financing mechanisms for low-carbon resilience initiatives in the city.",
       "Contributed research and analysis focused on the Montreal Protocol to 188-page compliance report on commitments of G7 member countries.",
       "Included a course on using qualitative and quantitative methods to conduct research for policy purposes, working with R and RStudio."
     ],
@@ -72,13 +72,13 @@ export const experience: myExperience[] = [
     name: "ICRI",
     value: "ICRI",
     time: "2019-2023",
-    link: "https://www.smiletrain.org",
+    link: "https://www.icrichild.org/",
     position: "Student",
     technologies: ["Squarespace"],
     content: [
-      "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
-      "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
-      "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs.",
+      "Wrote and curated social media content and developed new digital strategy, resulting in increase in website traffic x2, in Facebook likes x5, and Twitter followers x8.",
+      "Designed and managed new website using Squarespace, resulting in increased daily web traffic, newsletter signups, and number of inquiries about consulting services.",
+      "Designed brochures, fact sheets, advocacy materials, and other graphic content with Adobe Photoshop and Illustrator.",
     ],
   },
   {
@@ -88,9 +88,7 @@ export const experience: myExperience[] = [
     link: "https://www.ucdavis.edu/",
     position: "Student",
     content: [
-      "As the web team’s only dedicated frontend developer I designed, coded, and maintained website content on Smile Train’s domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
-      "Built and designed an app that generates email signatures with React, which was deployed to staff of 150+ employees.",
-      "Designed 2023 online annual report↗ using Figma, and built out using React and Tailwind, while working with with internal stakeholders to gather requirements based on technical and UI/UX needs.",
+      "I double majored in History and International Relations at UC Davis. I also studied abroad for a semester at the University of Melbourne, and for the summer in Geneva, where I .",
     ],
   },
 ];

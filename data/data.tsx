@@ -110,7 +110,7 @@ export const experience: myExperience[] = [
 
 interface projectsItems {
   name: string;
-  description: string;
+  description: string[];
   demo?: string;
   article?: string;
   source?: string;
@@ -122,39 +122,59 @@ export const projectItems: projectsItems[] = [
   {
     name: "Smile Train Annual Report",
     description:
-      "I designed and built Smile Train’s 2023 Annual Report, working with a stakeholders across the organization to inform design decisions.",
-    demo: "link",
-    article: "link",
-    source: "https://annualreport.smiletrain.org/2022",
+       ["I designed Smile Train's online annual report in Figma, and built it out using React, Tailwind, and CSS animations", 'I worked with stakeholders across the organization to inform design decisions'],
+    demo: "https://annualreport.smiletrain.org/2022",
+    article: "",
+    source: "",
     technologies: ["React", "Figma", "SCSS"],
-    img: "/project01.jpeg",
+    img: "/project-st-report.png",
   },
   {
     name: "Codelingo",
     description:
-      "Collaborated with 4-person team to build an app (React, Reduct, Google Firebase) that uses quiz games to teach users Javascript. Collaborated with 4-person team to build an app (React, Reduct, Google Firebase)",
-    demo: "link",
-    article: "link",
-    source: "link",
+      ["An app teaching users javascript through quiz games."],
+
+    demo: "",
+    article: "",
+    source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Express", "Firebase", "React", "Postgres"],
     img: "/codeLingoDesktop.png",
   },
+
   {
-    name: "Grand Slam Weather Analysis",
+    name: "Planet Plant",
     description:
-      "I designed and built Smile Train’s 2023 Annual Report, working with a number of",
-    source: "link",
+     [ "Worked with a group of 4 to build a fully deployed e-commerce website where users can buy plants and pay through Stripe.", "Designed and implemented the " ],
+    source: "https://github.com/OxNeptune/graceShopper",
+    demo: "",
+    article: "",
     technologies: [
       "React",
-      "Figma",
-      "SCSS",
-      "React",
-      "Figma",
-      "SCSS",
-      "React",
-      "Figma",
-      "SCSS",
+      "Redux",
+      "PostgreSQL",
+      "Express",
+      "Node.js",
+      "OAuth",
+      "Stripe API",
     ],
-    img: "/project01.jpeg",
+    img: "",
   },
+  // {
+  //   name: "Grand Slam Weather Analysis",
+  //   description:
+  //    [ "A project that analyzing the weather trends during tennis Grand Slams.", "I scraped data from Wikipedia with Python and used the .... API to get data for analysis"],
+  //   source: "link",
+  //   technologies: [
+  //     "React",
+  //     "Figma",
+  //     "SCSS",
+  //     "React",
+  //     "Figma",
+  //     "SCSS",
+  //     "React",
+  //     "Figma",
+  //     "SCSS",
+  //   ],
+  //   img: "/project01.jpeg",
+  // },
 ];

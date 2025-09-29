@@ -121,8 +121,10 @@ interface projectsItems {
 export const projectItems: projectsItems[] = [
   {
     name: "Smile Train Annual Report",
-    description:
-       ["I designed Smile Train's online annual report in Figma, and built it out using React, Tailwind, and CSS animations", 'I worked with stakeholders across the organization to inform design decisions'],
+    description: [
+      "I designed Smile Train's online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
+      "I worked with stakeholders across the organization to inform design decisions",
+    ],
     demo: "https://annualreport.smiletrain.org/2022",
     article: "",
     source: "",
@@ -131,8 +133,7 @@ export const projectItems: projectsItems[] = [
   },
   {
     name: "Codelingo",
-    description:
-      ["An app teaching users javascript through quiz games."],
+    description: ["An Duolingo-like app that teaches users javascript through quiz games.", "Built in a group of 4, within which I focused on the frontend build out and design, using React"],
 
     demo: "",
     article: "",
@@ -143,8 +144,11 @@ export const projectItems: projectsItems[] = [
 
   {
     name: "Planet Plant",
-    description:
-     [ "Worked with a group of 4 to build a fully deployed e-commerce website where users can buy plants and pay through Stripe.", "Designed and implemented the " ],
+    description: [
+      "A fully deployed e-commerce website where users can buy plants and pay through Stripe, built in a group.",
+      "I designed and styled the frontend with CSS and implemented the component flow using React.",
+      "We configured authentication with OAuth and a payment system with Stripe's API.",
+    ],
     source: "https://github.com/OxNeptune/graceShopper",
     demo: "",
     article: "",

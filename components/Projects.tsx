@@ -32,7 +32,7 @@ const Projects = () => {
                   <div className="mb-4 flex flex-wrap [&_p]:mr-6 [&_p]:mb-2 [&_p]:last:mr-0">
                     {article && (
                       <p>
-                        <a className="group hover-underline-outer" href={article}>
+                        <a target="_blank" className="group hover-underline-outer" href={article}>
                           <span className="hover-underline-inner">Article</span>{" "}
                           ↗
                         </a>
@@ -41,14 +41,14 @@ const Projects = () => {
 
                     {source && (
                       <p>
-                        <a className="group hover-underline-outer" href={source}>
+                        <a target="_blank" className="group hover-underline-outer" href={source}>
                           <span className="hover-underline-inner">Source</span> ↗
                         </a>
                       </p>
                     )}
                     {demo && (
                       <p>
-                        <a className="group hover-underline-outer" href={demo}>
+                        <a target="_blank" className="group hover-underline-outer" href={demo}>
                           <span className="hover-underline-inner">Demo</span> ↗
                         </a>
                       </p>
@@ -116,7 +116,7 @@ const Projects = () => {
                     {article && (
                       <p>
                         <a
-                          className="group hover-underline-outer"
+                          target="_blank" className="group hover-underline-outer"
                           href={article}
                         >
                           <span className="hover-underline-inner">Article</span>{" "}
@@ -128,7 +128,7 @@ const Projects = () => {
                     {source && (
                       <p>
                         <a
-                          className="group hover-underline-outer"
+                          target="_blank" className="group hover-underline-outer"
                           href={source}
                         >
                           <span className="hover-underline-inner">Source</span>{" "}
@@ -138,7 +138,7 @@ const Projects = () => {
                     )}
                     {demo && (
                       <p>
-                        <a className="group hover-underline-outer" href={demo}>
+                        <a target="_blank" className="group hover-underline-outer" href={demo}>
                           <span className="hover-underline-inner">Demo</span> ↗
                         </a>
                       </p>

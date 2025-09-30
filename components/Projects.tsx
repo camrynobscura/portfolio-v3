@@ -14,10 +14,11 @@ const Projects = () => {
           { name, description, demo, article, source, technologies, img },
           id,
         ) => (
+
           <React.Fragment key={id}>
             {!img ? (
               <div className="mb-6 rounded-2xl">
-                <div className="bg-project-card/75 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
+                <div className="bg-project-card/75 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
                   <div className="mb-4">
                     <h3 className="mb-4">{name}</h3>
                     <ul className="*:mb-6 *:last:mb-0">
@@ -69,7 +70,7 @@ const Projects = () => {
             ) : (
               <div className="mb-6 rounded-2xl sm:flex">
                 {/* Image Section */}
-                <div className="sm:my-8 sm:mr-[-10%] sm:basis-[60%]">
+                <div className="sm:my-8 sm:mr-[-10%] sm:basis-[60%] rounded-t-2xl sm:rounded-2xl">
                   <Image
                     alt={name}
                     quality={100}
@@ -81,7 +82,8 @@ const Projects = () => {
                       width: "100%",
                       height: "auto",
                       objectFit: "cover",
-                      borderRadius: "16px",
+                      overflow: "hidden",
+                      borderRadius: "inherit",
                     }}
                   ></Image>
                   <div className="mt-[-10%] hidden sm:mt-0 sm:mr-[16%] sm:block sm:pt-3">

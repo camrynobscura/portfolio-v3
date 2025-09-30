@@ -32,6 +32,7 @@ export const experience: myExperience[] = [
       "Figma",
       "Tailwind",
       "Typescript",
+      "Drupal",
     ],
     content: [
       "As the web team's only dedicated frontend developer I designed, coded, and maintained website content on Smile Train's domestic and international sites on Drupal, using HTML, CSS/SCSS, and Javascript, ensuring responsive design and standardized UI.",
@@ -48,9 +49,12 @@ export const experience: myExperience[] = [
     technologies: [
       "Javascript",
       "React",
+      "Redux",
       "Node.js",
       "PostgreSQL",
       "Express",
+      "Sequelize",
+      "Mocha & Chai",
       "CSS",
     ],
     content: [
@@ -123,22 +127,25 @@ export const projectItems: projectsItems[] = [
     name: "Smile Train Annual Report",
     description: [
       "I designed Smile Train's online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
-      "I worked with stakeholders across the organization to inform design decisions",
+      "I worked with stakeholders across the organization to inform design decisions and gather requirements based on technical and UI/UX needs.",
     ],
     demo: "https://annualreport.smiletrain.org/2022",
     article: "",
     source: "",
-    technologies: ["React", "Figma", "SCSS"],
+    technologies: ["React", "Tailwind", "Figma"],
     img: "/project-st-report.png",
   },
   {
     name: "Codelingo",
-    description: ["An Duolingo-like app that teaches users javascript through quiz games.", "Built in a group of 4, within which I focused on the frontend build out and design, using React"],
+    description: [
+      "A Duolingo-like progressive web app that quizzes you on your Javascript knowledge, and lets you compete with friends and rack up points to land on a live leaderboard.",
+      "I built this with a group of 4, and I focused on the frontend build out and design, using React, Redux, and CSS. The backend was built with Firebase's Realtime Database.",
+    ],
 
     demo: "",
     article: "",
     source: "https://github.com/code-lingo/code-lingo",
-    technologies: ["Express", "Firebase", "React", "Postgres"],
+    technologies: ["Firebase", "React", "Redux", "Heroku"],
     img: "/codeLingoDesktop.png",
   },
 

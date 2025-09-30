@@ -54,7 +54,7 @@ const Previously = () => {
                   </h3>
                   <ul className="*:mb-6 *:last:mb-0">
                     {content.map((item, i) => (
-                      <li key={i} className="">
+                      <li key={i}>
                         {item}
                       </li>
                     ))}

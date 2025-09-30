@@ -52,7 +52,7 @@ const Hero = () => {
             <div className="basis-1/2">
               <p>
                 <a className="group hover-underline-outer" href={email}>
-                  <span className="hover-underline-inner">Contact</span> ↗
+                  <span className="hover-underline-inner">Say Hi</span> ↗
                 </a>
               </p>
 

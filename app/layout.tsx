@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import {
-  Inter,
   Fira_Code,
   Nunito_Sans
 } from "next/font/google";

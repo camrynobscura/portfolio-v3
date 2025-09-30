@@ -100,13 +100,12 @@ const Projects = () => {
                 </div>
 
                 {/* Text Section */}
-                <div className="bg-project-card/75 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
+                <div className="bg-project-card/80 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
                   <div className="mb-4">
                     <h3 className="mb-4">{name}</h3>
-                    {/* <p className="mb-4 italic">{description}</p> */}
                     <ul className="*:mb-6 *:last:mb-0">
                       {description.map((item, i) => (
-                        <li key={i} className="">
+                        <li key={i}>
                           {item}
                         </li>
                       ))}

@@ -27,7 +27,6 @@ export const experience: myExperience[] = [
     technologies: [
       "Javascript",
       "CSS/SCSS",
-      "HTML",
       "React",
       "Figma",
       "Tailwind",
@@ -152,9 +151,8 @@ export const projectItems: projectsItems[] = [
   {
     name: "Planet Plant",
     description: [
-      "A fully deployed e-commerce website where users can buy plants and pay through Stripe, built in a group.",
-      "I designed and styled the frontend with CSS and implemented the component flow using React.",
-      "We configured authentication with OAuth and a payment system with Stripe's API.",
+      "A fully deployed e-commerce website where users can buy plants and pay through Stripe, built in a group of 4.",
+      "I designed and styled the frontend with CSS and implemented the component flow using React. We configured authentication with OAuth and a payment system with Stripe's API.",
     ],
     source: "https://github.com/OxNeptune/graceShopper",
     demo: "",

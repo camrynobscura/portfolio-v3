@@ -1,22 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&family=Bitcount+Single+Ink:wght@100..900&display=swap');
-@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
-
 @import "tailwindcss";
 
 :root {
-  --background: #181f17ff;
+  /* --background: #181f17ff; */
+  --background: #1a1f1aff;
   --foreground: #c2c2c2ff;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  /* font-family: Arial, Helvetica, sans-serif; */
-  font-family: "Space Mono", monospace;
 
+  font-family: var(--font-fira-code);
 }
 
 @theme {
@@ -24,51 +18,30 @@ body {
   --color-foreground: var(--foreground);
 
   --color-primary: rgba(123, 145, 114, 1);
+  --color-primary-light: rgba(123, 145, 114, 1);
   --color-project-card: rgba(48, 56, 51, 1);
-
-  --font-bitcount: "Oswald", sans-serif;
-  --font-space-mono: "Space Mono", monospace;
-  --font-inter: "Inter", sans-serif;
-  /* --font-primary */
-
 }
 
 @theme inline {
-
-  /* --font-main: var(--font-bitcount); */
-  --font-mono: var(--font-space-mono);
-  /* --font-sans: var(--font-geist-mono); */
-  --font-title: var(--font-bitcount)
-
-  /* --color-background: var(--background); */
-  /* --color-foreground: var(--foreground); */
-  /* --font-sans: var(--font-geist-sans); */
-  /* --font-mono: var(--font-geist-mono); */
+  --font-mono: var(--font-fira-mono);
+  --font-title: var(--font-nunito);
 }
-
-/*
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-} */
 
 @layer base {
   p {
-    @apply text-base font-mono;
+    @apply font-mono text-base leading-5.5;
   }
   li {
-    @apply text-base font-mono;
+    @apply font-mono text-base leading-5.5;
   }
   h1 {
-    @apply text-primary text-4xl font-title;
+    @apply text-primary font-title text-3xl font-[800];
   }
   h2 {
-    @apply text-primary font-title text-3xl;
+    @apply text-primary font-title text-2xl font-[700];
   }
   h3 {
-    @apply text-foreground font-title text-xl;
+    @apply text-white/70 font-title text-xl font-[700];
   }
   .non-hero-section {
     @apply flex w-full max-w-4xl flex-col p-4 sm:p-6;
@@ -82,31 +55,16 @@ body {
   .hover-underline-inner {
     @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-150 ease-out group-hover:bg-[length:100%_3px];
   }
-  /* .technology-pill {
-    @apply bg-primary/40 mr-2 rounded-lg px-4 py-2 text-sm font-bold last-of-type:mr-0;
-  } */
   .technology-pill {
-    @apply border-primary mr-2 mb-2 border-1 px-3 py-2 text-xs last-of-type:mr-0 tracking-tighter;
+    @apply border-primary mr-2 mb-2 border-1 px-3 py-2 text-xs font-[500] tracking-tighter last-of-type:mr-0;
   }
 }
 
-/* @layer components {
-  .card {
-    @apply border-2 border-amber-500;
-  }
-} */
-
 button[data-state="active"] {
-  @apply bg-foreground text-background border-1 border-foreground;
+  @apply bg-foreground text-background border-foreground border-1;
 }
 
 /*
 * {
   border: red 1px solid;
 } */
-
-.sm\:my-8 {
-  @media (width >= 40rem /* 640px */) {
-    margin-block: calc(var(--spacing) * 8) /* 2rem = 32px */;
-  }
-}

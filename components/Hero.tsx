@@ -30,22 +30,13 @@ const Hero = () => {
               Hi! I&apos;m a software engineer passionate about creating engaging experiences, fostering social connection, and provoking conversations through my work.
             </p> */}
             <p>
-              I&apos;m a software engineer specializing in building (and
-              occasionally designing) exceptional digital experiences.
-              Currently, I&apos;m focused on building accessible, human-centered
-              products at Upstatement. I just like making websites. I live in
-              Brooklyn.
-            </p>
-            <p>
-              I enjoy working in Javascript/Typescript, React, Next.js,
-              CSS/SCSS/Tailwind, Postgres, and Python. Check out what I&apos;ve
-              made with these technologies below.
+              I&apos;m a Brooklyn-based designer and developer who loves building beautiful and accessible websites. I especially enjoy working with React, Javascript, CSS/SCSS, and Postgres, and am currently seeking a diverse and innovative team working on projects that enrich the world.
             </p>
           </div>
 
           <div>
-            <p>Currently: Open to Opportunities</p>
-            <p>Based In: Brooklyn, NY</p>
+            <p><span className="font-[600]">Currently:</span> Open to Opportunities</p>
+            <p><span className="font-[600]">Based In:</span> Brooklyn, NY</p>
           </div>
 
           <div className="flex [&_p]:mb-2">

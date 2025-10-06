@@ -5,7 +5,7 @@ import SeparatorHeader from "./SeparatorHeader";
 
 const Previously = () => {
   return (
-    <section className="non-hero-section">
+    <section className="non-hero-section" id="previously">
       {/* Header */}
       <SeparatorHeader title={"Previously"} />
 

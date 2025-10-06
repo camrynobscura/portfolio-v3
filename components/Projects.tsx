@@ -5,7 +5,7 @@ import { projectItems } from "@/data/data";
 
 const Projects = () => {
   return (
-    <section className="non-hero-section">
+    <section className="non-hero-section" id="projects">
       {/* Header */}
       <SeparatorHeader title={"Projects"} />
 

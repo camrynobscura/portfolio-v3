@@ -6,7 +6,7 @@ const Footer = () => {
   const { email, github, linkedin, resume } = personalLinks;
 
   return (
-    <section className="non-hero-section pt-10">
+    <footer className="non-hero-section pt-10">
       {/* <SeparatorHeader title={"Contact & Links"} /> */}
 
       {/* <div className="mb-6 flex flex-wrap justify-start sm:justify-center [&_p]:basis-1/2 [&_p]:pb-2 sm:[&_p]:basis-auto sm:[&_p]:pr-8"> */}
@@ -57,7 +57,7 @@ const Footer = () => {
           Made with &lt;3 (and Next.js) in Brooklyn.
         </p>
       </div>
-    </section>
+    </footer>
   );
 };
 

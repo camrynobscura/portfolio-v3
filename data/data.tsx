@@ -4,7 +4,7 @@ export const personalLinks = {
   github: "https://github.com/camrynobscura",
   linkedin: "https://www.linkedin.com/in/camrynpearson/",
   email: "mailto:camrynpearson@gmail.com",
-  resume: "/Camryn_Pearson_Resume.pdf",
+  resume: "/Camryn_Pearson_Portfolio.pdf",
 };
 
 interface myExperience {
@@ -145,7 +145,7 @@ export const projectItems: projectsItems[] = [
     article: "",
     source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Firebase", "React", "Redux", "Heroku"],
-    img: "/codeLingoDesktop.png",
+    img: "/project-codelingo.png",
   },
 
   {

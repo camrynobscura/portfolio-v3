@@ -7,14 +7,12 @@ const Footer = () => {
 
   return (
     <footer className="non-hero-section pt-10">
-      {/* <SeparatorHeader title={"Contact & Links"} /> */}
 
-      {/* <div className="mb-6 flex flex-wrap justify-start sm:justify-center [&_p]:basis-1/2 [&_p]:pb-2 sm:[&_p]:basis-auto sm:[&_p]:pr-8"> */}
       <div className="mb-6 flex flex-wrap justify-center [&_p]:px-4 [&_p]:py-1">
         <div className="basis-1/2 sm:flex sm:justify-end">
           <p>
             <a className="group hover-underline-outer" href={email}>
-              <span className="hover-underline-inner">Say Hi</span> ↗
+              <span className="hover-underline-inner">Contact</span> ↗
             </a>
           </p>
 

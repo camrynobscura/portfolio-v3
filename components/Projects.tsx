@@ -111,7 +111,6 @@ const Projects = () => {
                       ))}
                     </ul>
                   </div>
-                  {/* <div className="mb-4 flex flex-wrap [&_p]:mr-4 [&_p]:mb-2"> */}
 
                   <div className="mb-4 flex flex-wrap [&_p]:mr-6 [&_p]:mb-2 [&_p]:last:mr-0">
                     {article && (

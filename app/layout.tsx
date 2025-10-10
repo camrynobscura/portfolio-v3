@@ -19,7 +19,7 @@ const nunitoSans = Nunito_Sans({
 
 export const metadata: Metadata = {
   title: "Camryn Pearson",
-  description: "Personal portfolio website of Camryn Pearson, software engineer and designer with experience in Javascript, React, Redux, Express, and Node.",
+  description: "Personal portfolio website of Camryn Pearson, software engineer and designer with experience in Javascript, React, CSS/SCSS, PostgreSQL, and Node.",
 };
 
 export default function RootLayout({

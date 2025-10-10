@@ -106,7 +106,7 @@ export const experience: myExperience[] = [
     link: "https://www.ucdavis.edu/",
     position: "Student",
     content: [
-      "I double majored in History and International Relations at UC Davis. I also studied abroad for a semester at the University of Melbourne, and for a summer in Geneva, where I studied global inquality at the University of Geneva.",
+      "I double majored in History and International Relations at UC Davis. I also studied abroad for a semester at the University of Melbourne, and for a summer in Geneva, where I studied global inequality at the University of Geneva.",
     ],
   },
 ];

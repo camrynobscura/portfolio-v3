@@ -33,10 +33,15 @@ const Hero = () => {
           <div className="*:mb-6 *:last:mb-0">
             <p>
               I&apos;m a Brooklyn-based designer and developer who loves
-              building beautiful and accessible websites. I especially enjoy
-              working with React, Javascript, CSS/SCSS, and Postgres, and am
-              currently seeking a diverse and innovative team working on
-              projects that enrich the world.
+              building beautiful and accessible websites&mdash;I especially
+              enjoy working with React, Javascript, CSS/SCSS, and PostgreSQL.
+            </p>
+            <p>
+              I&rsquo;m currently seeking a diverse and collaborative team
+              working on projects that are helping enrich the world. Feel free
+              to <a className="inline-link" href={email}>reach out</a> if this sounds like your team or a team you know, if
+              have any questions about my projects, or if you just want to say
+              hi!
             </p>
           </div>
 
@@ -44,7 +49,7 @@ const Hero = () => {
             <div className="basis-1/2">
               <p>
                 <a className="group hover-underline-outer" href={email}>
-                  <span className="hover-underline-inner">Say Hi</span> ↗
+                  <span className="hover-underline-inner">Contact</span> ↗
                 </a>
               </p>
 

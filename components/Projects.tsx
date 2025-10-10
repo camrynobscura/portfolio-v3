@@ -17,8 +17,8 @@ const Projects = () => {
 
           <React.Fragment key={id}>
             {!img ? (
-              <div className="mb-6 rounded-2xl">
-                <div className="bg-project-card/75 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
+              <div className="mb-6 rounded-xl">
+                <div className="bg-project-card/75 rounded-b-xl p-6 backdrop-blur-sm sm:basis-[50%] rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20">
                   <div className="mb-4">
                     <h3 className="mb-4">{name}</h3>
                     <ul className="*:mb-6 *:last:mb-0">
@@ -68,9 +68,9 @@ const Projects = () => {
                 </div>
               </div>
             ) : (
-              <div className="mb-6 rounded-2xl sm:flex">
+              <div className="mb-6 rounded-xl sm:flex">
                 {/* Image Section */}
-                <div className="sm:my-8 sm:mr-[-10%] sm:basis-[60%] rounded-t-2xl sm:rounded-2xl">
+                <div className="sm:my-8 sm:mr-[-10%] sm:basis-[60%] rounded-t-xl sm:rounded-xl">
                   <Image
                     alt={name}
                     quality={100}
@@ -100,7 +100,7 @@ const Projects = () => {
                 </div>
 
                 {/* Text Section */}
-                <div className="bg-project-card/80 rounded-b-2xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-2xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/60">
+                <div className="bg-project-card/90 rounded-b-xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20">
                   <div className="mb-4">
                     <h3 className="mb-4">{name}</h3>
                     <ul className="*:mb-6 *:last:mb-0">

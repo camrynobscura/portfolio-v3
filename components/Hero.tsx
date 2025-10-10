@@ -9,7 +9,7 @@ const Hero = () => {
     <section className="flex min-h-[100dvh] max-w-4xl flex-col p-4 sm:flex-row sm:items-center sm:p-6">
       <div className="flex flex-col sm:flex-row sm:items-center">
         {/* hero image */}
-        <div className="pb-6 sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-3 sm:pb-0">
+        <div className="pb-6 sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-3 sm:pb-0 sm:drop-shadow-lg sm:drop-shadow-black/20">
           <Image
             src="/profile.jpg"
             width={0}
@@ -19,7 +19,7 @@ const Hero = () => {
               width: "100%",
               height: "auto",
               objectFit: "cover",
-              borderRadius: "16px",
+              borderRadius: "12px",
             }}
             quality={100}
             alt="Photo of Camryn Pearson"

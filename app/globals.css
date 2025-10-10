@@ -34,9 +34,9 @@ body {
   li {
     @apply font-mono text-base leading-5.5;
   }
-  /* a {
-    @apply font-[600]
-  } */
+  a {
+    @apply font-[600] text-white/80;
+  }
   h1 {
     @apply text-primary font-title text-3xl font-[700];
   }
@@ -59,7 +59,7 @@ body {
     @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 underline decoration-2 underline-offset-7 transition-all duration-150 ease-out group-hover:bg-[length:100%_3px];
   }
   .technology-pill {
-    @apply border-primary mr-2 mb-2 border-1 px-3 py-2 text-xs font-[700] tracking-tighter last-of-type:mr-0;
+    @apply border-primary mr-2 mb-2 border-1 px-3 py-1 text-xs font-[700] tracking-tighter last-of-type:mr-0;
   }
 }
 
@@ -67,7 +67,7 @@ button[data-state="active"] {
   @apply bg-foreground text-background border-foreground border-1;
 }
 
-
+/*
 * {
   border: red 1px solid;
-}
+} */

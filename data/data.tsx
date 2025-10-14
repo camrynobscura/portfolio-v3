@@ -1,5 +1,3 @@
-export const blogPosts = [];
-
 export const personalLinks = {
   github: "https://github.com/camrynobscura",
   linkedin: "https://www.linkedin.com/in/camrynpearson/",

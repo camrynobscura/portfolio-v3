@@ -32,9 +32,9 @@ const Hero = () => {
 
           <div className="*:mb-6 *:last:mb-0">
             <p>
-              I&apos;m a Brooklyn-based designer and developer who loves
+              I&apos;m a Brooklyn-based fullstack developer who loves
               building beautiful and accessible websites&mdash;I especially
-              enjoy working with React, Javascript, CSS/SCSS, and PostgreSQL.
+              love working with React, Javascript, CSS/SCSS, Next.js, and PostgreSQL.
             </p>
             <p>
               I&rsquo;m currently seeking a diverse and collaborative team

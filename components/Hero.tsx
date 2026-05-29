@@ -9,9 +9,9 @@ const Hero = () => {
     <section className="flex min-h-[100dvh] max-w-4xl flex-col p-4 sm:flex-row sm:items-center sm:p-6">
       <div className="flex flex-col sm:flex-row sm:items-center">
         {/* hero image */}
-        <div className="pb-6 sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-3 sm:pb-0 sm:drop-shadow-lg sm:drop-shadow-black/20">
+        <div className="sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 mix-blend-screen sm:p-10 p-20">
           <Image
-            src="/profile.jpg"
+            src="/glitch.gif"
             width={0}
             height={0}
             sizes="100dvw"
@@ -32,7 +32,7 @@ const Hero = () => {
 
           <div className="*:mb-6 *:last:mb-0">
             <p>
-              I&apos;m a Brooklyn-based fullstack developer who loves
+              I&apos;m an experienced Brooklyn-based designer and developer who loves
               building beautiful and accessible websites&mdash;I especially
               love working with React, Javascript, CSS/SCSS, Next.js, and PostgreSQL.
             </p>

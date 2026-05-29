@@ -8,11 +8,11 @@ const Footer = () => {
   return (
     <footer className="non-hero-section pt-10">
 
-      <div className="mb-6 flex flex-wrap justify-center [&_p]:px-4 [&_p]:py-1">
+      <div className="mb-6 flex flex-wrap justify-center [&_p]:px-2 [&_p]:py-1">
         <div className="basis-1/2 sm:flex sm:justify-end">
           <p>
             <a className="group hover-underline-outer" href={email}>
-              <span className="hover-underline-inner">Contact</span> ↗
+              <span className="hover-underline-inner">Contact</span>
             </a>
           </p>
 
@@ -22,7 +22,7 @@ const Footer = () => {
               className="group hover-underline-outer"
               href={resume}
             >
-              <span className="hover-underline-inner">Resume</span> ↗
+              <span className="hover-underline-inner">Resume</span>
             </a>
           </p>
         </div>
@@ -34,7 +34,7 @@ const Footer = () => {
               className="group hover-underline-outer"
               href={linkedin}
             >
-              <span className="hover-underline-inner">LinkedIn</span> ↗
+              <span className="hover-underline-inner">LinkedIn</span>
             </a>
           </p>
 
@@ -44,7 +44,7 @@ const Footer = () => {
               className="group hover-underline-outer"
               href={github}
             >
-              <span className="hover-underline-inner">Github</span> ↗
+              <span className="hover-underline-inner">Github</span>
             </a>
           </p>
         </div>

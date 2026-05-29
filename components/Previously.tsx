@@ -21,7 +21,7 @@ const Previously = () => {
           defaultValue={tabs[0].value}
           className="flex items-start justify-center sm:flex-row"
         >
-          <TabsList className="border-foreground my-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
+          <TabsList className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
             {tabs.map((tab) => (
               <TabsTrigger
                 key={tab.value}

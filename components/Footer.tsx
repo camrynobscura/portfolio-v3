@@ -6,10 +6,10 @@ const Footer = () => {
   const { email, github, linkedin, resume } = personalLinks;
 
   return (
-    <footer className="non-hero-section pt-10">
+    <footer className="non-hero-section">
 
       <div className="mb-6 flex flex-wrap justify-center [&_p]:px-2 [&_p]:py-1">
-        <div className="basis-1/2 sm:flex sm:justify-end">
+        <div className="flex justify-end">
           <p>
             <a className="group hover-underline-outer" href={email}>
               <span className="hover-underline-inner">Contact</span>
@@ -27,7 +27,7 @@ const Footer = () => {
           </p>
         </div>
 
-        <div className="basis-1/2 sm:flex sm:justify-start">
+        <div className="flex justify-start">
           <p>
             <a
               target="_blank"

@@ -3,7 +3,7 @@
 :root {
   /* --background: #181f17ff; */
   --background: #1a1f1aff;
-  --foreground: #c2c2c2ff;
+  --foreground: rgb(213, 213, 213);
 }
 
 body {
@@ -20,7 +20,7 @@ body {
   --color-primary: rgba(123, 145, 114, 1);
   --color-primary-light: rgba(123, 145, 114, 1);
   /* --color-project-card: rgba(48, 56, 51, 1); */
-  --color-project-card: rgb(41, 53, 36);
+  --color-project-card: rgb(32, 39, 30);
 
 }
 

@@ -50,7 +50,7 @@ const Projects = () => {
                     {demo && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={demo}>
-                          <span className="hover-underline-inner">Demo</span> ↗
+                          <span className="hover-underline-inner">Live</span> ↗
                         </a>
                       </p>
                     )}
@@ -139,7 +139,7 @@ const Projects = () => {
                     {demo && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={demo}>
-                          <span className="hover-underline-inner">Demo</span> ↗
+                          <span className="hover-underline-inner">Live</span> ↗
                         </a>
                       </p>
                     )}

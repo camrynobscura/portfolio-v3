@@ -49,7 +49,7 @@ const Hero = () => {
             <div className="basis-1/2">
               <p>
                 <a className="group hover-underline-outer" href={email}>
-                  <span className="hover-underline-inner">Contact</span> ↗
+                  <span className="hover-underline-inner pr-1">Contact</span>↗
                 </a>
               </p>
 
@@ -59,7 +59,7 @@ const Hero = () => {
                   className="group hover-underline-outer"
                   href={resume}
                 >
-                  <span className="hover-underline-inner">Resume</span> ↗
+                  <span className="hover-underline-inner pr-1">Resume</span>↗
                 </a>
               </p>
             </div>
@@ -70,7 +70,7 @@ const Hero = () => {
                   className="group hover-underline-outer"
                   href={linkedin}
                 >
-                  <span className="hover-underline-inner">LinkedIn</span> ↗
+                  <span className="hover-underline-inner pr-1">LinkedIn</span>↗
                 </a>
               </p>
 
@@ -80,7 +80,7 @@ const Hero = () => {
                   className="group hover-underline-outer"
                   href={github}
                 >
-                  <span className="hover-underline-inner">Github</span> ↗
+                  <span className="hover-underline-inner pr-1">Github</span>↗
                 </a>
               </p>
             </div>

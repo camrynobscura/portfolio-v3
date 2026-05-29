@@ -26,7 +26,7 @@ const Previously = () => {
               <TabsTrigger
                 key={tab.value}
                 value={tab.value}
-                className="hover:border-foreground hover:bg-background hover:text-foreground mx-1 my-1 basis-1/2 cursor-pointer hover:border sm:my-1 sm:basis-full"
+                className="hover:border-foreground hover:bg-background hover:text-foreground mx-1 my-1 basis-1/2 cursor-pointer hover:border sm:my-1 sm:basis-full pt-1.5"
               >
                 {tab.name}
               </TabsTrigger>

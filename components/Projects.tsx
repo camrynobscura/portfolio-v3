@@ -34,8 +34,7 @@ const Projects = () => {
                     {article && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={article}>
-                          <span className="hover-underline-inner">Article</span>{" "}
-                          ↗
+                          <span className="hover-underline-inner">Article</span>
                         </a>
                       </p>
                     )}
@@ -43,14 +42,14 @@ const Projects = () => {
                     {source && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={source}>
-                          <span className="hover-underline-inner">Source</span> ↗
+                          <span className="hover-underline-inner">Source</span>
                         </a>
                       </p>
                     )}
                     {demo && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={demo}>
-                          <span className="hover-underline-inner">Live</span> ↗
+                          <span className="hover-underline-inner">Live</span>
                         </a>
                       </p>
                     )}
@@ -100,7 +99,7 @@ const Projects = () => {
                 </div>
 
                 {/* Text Section */}
-                <div className="bg-project-card/90 rounded-b-xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20">
+                <div className="bg-project-card/95 rounded-b-xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20">
                   <div className="mb-4">
                     <h3 className="mb-4">{name}</h3>
                     <ul className="*:mb-6 *:last:mb-0">
@@ -119,8 +118,7 @@ const Projects = () => {
                           target="_blank" className="group hover-underline-outer"
                           href={article}
                         >
-                          <span className="hover-underline-inner">Article</span>{" "}
-                          ↗
+                          <span className="hover-underline-inner">Article</span>
                         </a>
                       </p>
                     )}
@@ -131,15 +129,14 @@ const Projects = () => {
                           target="_blank" className="group hover-underline-outer"
                           href={source}
                         >
-                          <span className="hover-underline-inner">Source</span>{" "}
-                          ↗
+                          <span className="hover-underline-inner">Source</span>
                         </a>
                       </p>
                     )}
                     {demo && (
                       <p>
                         <a target="_blank" className="group hover-underline-outer" href={demo}>
-                          <span className="hover-underline-inner">Live</span> ↗
+                          <span className="hover-underline-inner">Live</span>
                         </a>
                       </p>
                     )}

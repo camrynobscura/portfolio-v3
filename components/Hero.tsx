@@ -7,9 +7,9 @@ const Hero = () => {
 
   return (
     <section className="flex min-h-[100dvh] max-w-4xl flex-col p-4 sm:flex-row sm:items-center sm:p-6">
-      <div className="flex flex-col sm:flex-row sm:items-center">
+      <div className="flex flex-col sm:flex-row sm:items-center min-h-min">
         {/* hero image */}
-        <div className="sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 mix-blend-screen sm:p-10 pb-5">
+        <div className="sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 mix-blend-screen sm:p-10 pb-5 h-auto">
           <Image
             src="/glitch.gif"
             unoptimized={true}
@@ -18,7 +18,7 @@ const Hero = () => {
             sizes="100dvw"
             style={{
               width: "100%",
-              height: "auto",
+              height: "350px",
               objectFit: "cover",
               borderRadius: "12px",
             }}

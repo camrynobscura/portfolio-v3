@@ -7,9 +7,9 @@ const Hero = () => {
 
   return (
     <section className="flex min-h-[100dvh] max-w-4xl flex-col p-4 sm:flex-row sm:items-center sm:p-6">
-      <div className="flex flex-col sm:flex-row sm:items-center">
+      <div className="flex flex-col-reverse sm:flex-row sm:items-center">
         {/* hero image */}
-        <div className="min-h-[515px] sm:min-h-[auto] sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 sm:p-10 mix-blend-screen">
+        <div className="min-h-[100%] sm:min-h-[auto] sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 sm:p-10 mix-blend-screen">
           <Image
             src="/glitch.gif"
             width={0}
@@ -27,7 +27,7 @@ const Hero = () => {
         </div>
 
         {/* intro text */}
-        <div className="pl-0 *:mb-6 *:last:mb-0 sm:basis-1/2 sm:pl-3">
+        <div className="pl-0 *:mb-6 *:last:mb-0 sm:basis-1/2 sm:pl-3 sm:pt-0 sm:pb-0 pt-6 pb-10">
           <h1>Hi, I&apos;m Camryn.</h1>
 
           <div className="*:mb-6 *:last:mb-0">

@@ -9,7 +9,7 @@ const Hero = () => {
     <section className="flex min-h-[100dvh] max-w-4xl flex-col p-4 sm:flex-row sm:items-center sm:p-6">
       <div className="flex flex-col sm:flex-row sm:items-center">
         {/* hero image */}
-        <div className="sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 mix-blend-screen sm:p-10 p-20">
+        <div className="min-h-[515px] sm:min-h-[auto] sm:basis-1/2 sm:self-start sm:pt-[6px] sm:pr-6 sm:pb-0 sm:p-10 mix-blend-screen">
           <Image
             src="/glitch.gif"
             width={0}

@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import {
-  Fira_Code,
-  Nunito_Sans
-} from "next/font/google";
+import { Fira_Code, Nunito_Sans } from "next/font/google";
 import "./globals.css";
 
 const firaCode = Fira_Code({
@@ -17,9 +14,31 @@ const nunitoSans = Nunito_Sans({
   weight: "variable",
 });
 
+const siteName = "Camryn Pearson";
+const title = "Camryn Pearson — Designer & Developer";
+const description =
+  "Brooklyn-based designer and developer building beautiful, accessible websites with React, Javascript, Next.js, and PostgreSQL.";
+
 export const metadata: Metadata = {
-  title: "Camryn Pearson",
-  description: "Personal portfolio website of Camryn Pearson, software engineer and designer with experience in Javascript, React, CSS/SCSS, PostgreSQL, and Node.",
+  title,
+  description,
+  metadataBase: new URL("https://www.camrynpearson.com/"),
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title,
+    description,
+    url: "/",
+    siteName,
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function RootLayout({
@@ -29,7 +48,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${nunitoSans.variable} ${firaCode.variable} antialiased`}>
+      <body
+        className={`${nunitoSans.variable} ${firaCode.variable} antialiased`}
+      >
         {children}
       </body>
     </html>

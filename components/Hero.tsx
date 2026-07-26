@@ -33,16 +33,10 @@ const Hero = () => {
 
           <div className="*:mb-6 *:last:mb-0">
             <p>
-              I&apos;m an experienced Brooklyn-based designer and developer who loves
-              building beautiful and accessible websites&mdash;I especially
-              love working with React, Javascript, CSS/SCSS, Next.js, and PostgreSQL.
+              I&apos;m a Brooklyn-based designer and developer who builds beautiful, accessible websites. I work mostly with React, Next.js, JavaScript, CSS/SCSS, and PostgreSQL.
             </p>
             <p>
-              I&rsquo;m currently seeking a diverse and collaborative team
-              working on projects that are helping enrich the world. Feel free
-              to <a className="inline-link" href={email}>reach out</a> if this sounds like your team or a team you know, if
-              have any questions about my projects, or if you just want to say
-              hi!
+              I&apos;m currently looking for a collaborative team doing work that matters — nonprofit and mission-driven projects especially. Feel free to <a className="inline-link" href={email}>reach out</a> if that sounds like your team, or if you just want to say hi.
             </p>
           </div>
 

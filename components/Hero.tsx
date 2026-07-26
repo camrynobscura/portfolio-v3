@@ -29,14 +29,14 @@ const Hero = () => {
 
         {/* intro text */}
         <div className="pl-0 *:mb-6 *:last:mb-0 sm:basis-1/2 sm:pl-3">
-          <h1>Hi, I&apos;m Camryn.</h1>
+          <h1>Hi, I&rsquo;m Camryn.</h1>
 
           <div className="*:mb-6 *:last:mb-0">
             <p>
-              I&apos;m a Brooklyn-based designer and developer who builds beautiful, accessible websites. I work mostly with React, Next.js, JavaScript, CSS/SCSS, and PostgreSQL.
+              I&rsquo;m a Brooklyn-based designer and developer who builds beautiful, accessible websites. I work mostly with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.
             </p>
             <p>
-              I&apos;m currently looking for a collaborative team doing work that matters — nonprofit and mission-driven projects especially. Feel free to <a className="inline-link" href={email}>reach out</a> if that sounds like your team, or if you just want to say hi.
+              I&rsquo;m currently looking for a collaborative team doing work that matters — nonprofit and mission-driven projects especially. Feel free to <a className="inline-link" href={email}>reach out</a> if that sounds like your team, or if you just want to say hi.
             </p>
           </div>
 

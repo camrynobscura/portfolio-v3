@@ -45,7 +45,7 @@ const Previously = () => {
                 technologies,
               }) => (
                 <TabsContent key={slug(name)} value={slug(name)}>
-                  <p className="mb-0 text-foreground/75 text-sm">{time}</p>
+                  <p className="mb-0 text-foreground/75 text-sm leading-tight">{time}</p>
                   <h3 className="mb-4">
                     {position} @{" "}
                     <a target="_blank" className="hover-underline-outer group" href={link}>

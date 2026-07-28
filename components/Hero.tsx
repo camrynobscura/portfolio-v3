@@ -51,18 +51,18 @@ const Hero = () => {
           <div className="flex [&_p]:mb-2">
             <div className="basis-1/2">
               <p>
-                <a className="group hover-underline-outer" href={email}>
-                  <span className="hover-underline-inner pr-1">Contact</span>↗
+                <a className="group hover-underline-outer link-arrow" href={email}>
+                  <span className="hover-underline-inner">Contact</span>
                 </a>
               </p>
 
               <p>
                 <a
                   target="_blank"
-                  className="group hover-underline-outer"
+                  className="group hover-underline-outer link-arrow"
                   href={resume}
                 >
-                  <span className="hover-underline-inner pr-1">Resume</span>↗
+                  <span className="hover-underline-inner">Resume</span>
                 </a>
               </p>
             </div>
@@ -70,20 +70,20 @@ const Hero = () => {
               <p>
                 <a
                   target="_blank"
-                  className="group hover-underline-outer"
+                  className="group hover-underline-outer link-arrow"
                   href={linkedin}
                 >
-                  <span className="hover-underline-inner pr-1">LinkedIn</span>↗
+                  <span className="hover-underline-inner">LinkedIn</span>
                 </a>
               </p>
 
               <p>
                 <a
                   target="_blank"
-                  className="group hover-underline-outer"
+                  className="group hover-underline-outer link-arrow"
                   href={github}
                 >
-                  <span className="hover-underline-inner pr-1">Github</span>↗
+                  <span className="hover-underline-inner">Github</span>
                 </a>
               </p>
             </div>

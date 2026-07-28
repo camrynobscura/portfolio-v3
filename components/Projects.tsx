@@ -70,11 +70,11 @@ const Projects = () => {
             >
               <div className="mb-4">
                 <h3 className="mb-4">{name}</h3>
-                <ul className="*:mb-6 *:last:mb-0">
+                <div className="*:mb-6 *:last:mb-0">
                   {description.map((item, i) => (
-                    <li key={i}>{item}</li>
+                    <p key={i}>{item}</p>
                   ))}
-                </ul>
+                </div>
               </div>
 
               <div className="mb-4 flex flex-wrap [&_p]:mr-6 [&_p]:mb-2 [&_p]:last:mr-0">

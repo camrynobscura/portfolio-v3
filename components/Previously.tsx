@@ -52,13 +52,13 @@ const Previously = () => {
                       <span className="hover-underline-inner">{name}</span>
                     </a>
                   </h3>
-                  <ul className="*:mb-6 *:last:mb-0">
+                  <div className="*:mb-6 *:last:mb-0">
                     {content.map((item, i) => (
-                      <li key={i}>
+                      <p key={i}>
                         {item}
-                      </li>
+                      </p>
                     ))}
-                  </ul>
+                  </div>
 
                   {technologies && (
                     <ul className="mt-6 flex flex-wrap">

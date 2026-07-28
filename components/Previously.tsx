@@ -2,6 +2,7 @@ import React from "react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { experience as tabs } from "@/data/data";
 import SeparatorHeader from "./SeparatorHeader";
+const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
 
 const Previously = () => {
   return (
@@ -18,14 +19,14 @@ const Previously = () => {
       <div>
         <Tabs
           orientation="vertical"
-          defaultValue={tabs[0].value}
+          defaultValue={slug(tabs[0].name)}
           className="flex items-start justify-center sm:flex-row"
         >
           <TabsList className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
             {tabs.map((tab) => (
               <TabsTrigger
-                key={tab.value}
-                value={tab.value}
+                key={slug(tab.name)}
+                value={slug(tab.name)}
                 className="hover:border-foreground hover:bg-background hover:text-foreground mx-1 my-1 basis-1/2 cursor-pointer hover:border sm:my-1 sm:basis-full pt-1.5"
               >
                 {tab.name}
@@ -36,7 +37,6 @@ const Previously = () => {
           <div className="text-muted-foreground flex items-center justify-center sm:basis-3/4 sm:pt-[7px] sm:pl-4">
             {tabs.map(
               ({
-                value,
                 time,
                 link,
                 content,
@@ -44,7 +44,7 @@ const Previously = () => {
                 position,
                 technologies,
               }) => (
-                <TabsContent key={value} value={value}>
+                <TabsContent key={slug(name)} value={slug(name)}>
                   <h4 className="mb-0 text-foreground/75">{time}</h4>
                   <h3 className="mb-4">
                     {position} @{" "}

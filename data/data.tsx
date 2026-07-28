@@ -7,7 +7,6 @@ export const personalLinks = {
 
 interface myExperience {
   name: string;
-  value: string;
   time: string;
   link: string;
   position: string;
@@ -18,7 +17,6 @@ interface myExperience {
 export const experience: myExperience[] = [
   {
     name: "Smile Train",
-    value: "Smile Train",
     time: "2019-2023",
     link: "https://www.smiletrain.org",
     position: "Frontend Developer",
@@ -39,7 +37,6 @@ export const experience: myExperience[] = [
   },
   {
     name: "Grace Hopper Academy",
-    value: "Grace Hopper Academy",
     time: "2018-2019",
     link: "https://www.gracehopper.com/",
     position: "Student",
@@ -61,7 +58,6 @@ export const experience: myExperience[] = [
   },
   {
     name: "Human Rights Watch",
-    value: "Human Rights Watch",
     time: "2016",
     link: "https://www.hrw.org/",
     position: "Health & Human Rights Division Intern",
@@ -73,7 +69,6 @@ export const experience: myExperience[] = [
   },
   {
     name: "University of Toronto",
-    value: "University of Toronto",
     time: "2015-2017",
     link: "https://munkschool.utoronto.ca/",
     position: "MGA Student",
@@ -86,7 +81,6 @@ export const experience: myExperience[] = [
   },
   {
     name: "ICRI",
-    value: "ICRI",
     time: "2013-2015",
     link: "https://www.icrichild.org/",
     position: "Program Associate",
@@ -99,7 +93,6 @@ export const experience: myExperience[] = [
   },
   {
     name: "UC Davis",
-    value: "UC Davis",
     time: "2007-2011",
     link: "https://www.ucdavis.edu/",
     position: "Student",

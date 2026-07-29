@@ -7,52 +7,44 @@ const Footer = () => {
 
   return (
     <footer className="non-hero-section">
-
-      <div className="mb-6 flex flex-wrap justify-center [&_p]:px-2 [&_p]:py-1">
-        <div className="flex justify-end">
-          <p>
-            <a className="group hover-underline-outer" href={email}>
-              <span className="hover-underline-inner">Contact</span>
-            </a>
-          </p>
-
-          <p>
-            <a
-              target="_blank"
-              className="group hover-underline-outer"
-              href={resume}
-            >
-              <span className="hover-underline-inner">Resume</span>
-            </a>
-          </p>
-        </div>
-
-        <div className="flex justify-start">
-          <p>
-            <a
-              target="_blank"
-              className="group hover-underline-outer"
-              href={linkedin}
-            >
-              <span className="hover-underline-inner">LinkedIn</span>
-            </a>
-          </p>
-
-          <p>
-            <a
-              target="_blank"
-              className="group hover-underline-outer"
-              href={github}
-            >
-              <span className="hover-underline-inner">Github</span>
-            </a>
-          </p>
-        </div>
-      </div>
+      <ul className="mb-6 flex flex-wrap justify-center [&_li]:px-2 [&_li]:py-1">
+        <li>
+          <a className="group hover-underline-outer" href={email}>
+            <span className="hover-underline-inner">Contact</span>
+          </a>
+        </li>
+        <li>
+          <a
+            target="_blank"
+            className="group hover-underline-outer"
+            href={resume}
+          >
+            <span className="hover-underline-inner">Resume</span>
+          </a>
+        </li>
+        <li>
+          <a
+            target="_blank"
+            className="group hover-underline-outer"
+            href={linkedin}
+          >
+            <span className="hover-underline-inner">LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a
+            target="_blank"
+            className="group hover-underline-outer"
+            href={github}
+          >
+            <span className="hover-underline-inner">Github</span>
+          </a>
+        </li>
+      </ul>
 
       <div className="flex justify-center">
-        <p className="text-foreground/60 text-center">
-          Made with &lt;3 (and Next.js) in Brooklyn.
+        <p className="text-foreground/60 text-center text-sm">
+          Made with &lt;3 in Brooklyn
         </p>
       </div>
     </footer>

@@ -48,46 +48,43 @@ const Hero = () => {
             </p>
           </div>
 
-          <div className="flex [&_p]:mb-2">
-            <div className="basis-1/2">
-              <p>
-                <a className="group hover-underline-outer link-arrow" href={email}>
-                  <span className="hover-underline-inner">Contact</span>
-                </a>
-              </p>
-
-              <p>
-                <a
-                  target="_blank"
-                  className="group hover-underline-outer link-arrow"
-                  href={resume}
-                >
-                  <span className="hover-underline-inner">Resume</span>
-                </a>
-              </p>
-            </div>
-            <div className="basis-1/2">
-              <p>
-                <a
-                  target="_blank"
-                  className="group hover-underline-outer link-arrow"
-                  href={linkedin}
-                >
-                  <span className="hover-underline-inner">LinkedIn</span>
-                </a>
-              </p>
-
-              <p>
-                <a
-                  target="_blank"
-                  className="group hover-underline-outer link-arrow"
-                  href={github}
-                >
-                  <span className="hover-underline-inner">Github</span>
-                </a>
-              </p>
-            </div>
-          </div>
+          <ul className="grid grid-flow-col grid-rows-2 [&_li]:mb-2">
+            <li>
+              <a
+                className="group hover-underline-outer link-arrow"
+                href={email}
+              >
+                <span className="hover-underline-inner">Contact</span>
+              </a>
+            </li>
+            <li>
+              <a
+                target="_blank"
+                className="group hover-underline-outer link-arrow"
+                href={resume}
+              >
+                <span className="hover-underline-inner">Resume</span>
+              </a>
+            </li>
+            <li>
+              <a
+                target="_blank"
+                className="group hover-underline-outer link-arrow"
+                href={linkedin}
+              >
+                <span className="hover-underline-inner">LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a
+                target="_blank"
+                className="group hover-underline-outer link-arrow"
+                href={github}
+              >
+                <span className="hover-underline-inner">Github</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

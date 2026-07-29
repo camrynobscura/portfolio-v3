@@ -2,8 +2,8 @@
 
 :root {
   /* --background: #181f17ff; */
-  --background: #1a1f1aff;
-  --foreground: rgb(213, 213, 213);
+  --background: rgb(18, 22, 31);
+  --foreground: rgb(200, 200, 200);
 }
 
 body {
@@ -17,10 +17,10 @@ body {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
-  --color-primary: rgba(123, 145, 114, 1);
-  --color-primary-light: rgba(123, 145, 114, 1);
+  --color-primary: rgb(227, 120, 163);
+  --color-primary-light: rgb(146, 146, 146);
   /* --color-project-card: rgba(48, 56, 51, 1); */
-  --color-project-card: rgb(32, 39, 30);
+  --color-project-card: rgb(28, 36, 45);
 }
 
 @theme inline {
@@ -45,7 +45,7 @@ body {
     @apply text-primary font-title text-2xl font-[800];
   }
   h3 {
-    @apply font-title text-xl font-[700] text-white/70;
+    @apply font-title text-xl font-[700] text-white/85;
   }
   .non-hero-section {
     @apply flex w-full max-w-4xl flex-col p-4 sm:p-6;

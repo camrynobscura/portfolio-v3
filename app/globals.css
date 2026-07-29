@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  /* --background: #181f17ff; */
   --background: rgb(18, 22, 31);
   --foreground: rgb(200, 200, 200);
+  color-scheme: dark;
 }
 
 body {
@@ -19,7 +19,6 @@ body {
 
   --color-primary: rgb(227, 120, 163);
   --color-primary-light: rgb(146, 146, 146);
-  /* --color-project-card: rgba(48, 56, 51, 1); */
   --color-project-card: rgb(28, 36, 45);
 }
 

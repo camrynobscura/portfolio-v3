@@ -28,7 +28,7 @@ const ProjectLink = ({ href, label }: { href: string; label: string }) => (
 
 const Projects = () => {
   return (
-    <section className="non-hero-section" id="projects">
+    <section aria-label="Projects" className="non-hero-section" id="projects">
       {/* Header */}
       <SeparatorHeader title={"Projects"} />
 

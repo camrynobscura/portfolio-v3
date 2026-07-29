@@ -18,7 +18,6 @@ body {
   --color-foreground: var(--foreground);
 
   --color-primary: rgb(227, 120, 163);
-  --color-primary-light: rgb(146, 146, 146);
   --color-project-card: rgb(28, 36, 45);
 }
 

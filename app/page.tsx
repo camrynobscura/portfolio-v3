@@ -6,11 +6,13 @@ import Nav from "@/components/Nav";
 
 export default function Home() {
   return (
-    <div className="flex flex-col items-center justify-center">
+    <div className="flex flex-col items-center">
       {/* <Nav /> */}
-      <Hero />
-      <Previously />
-      <Projects />
+      <main className="flex w-full flex-col items-center">
+        <Hero />
+        <Previously />
+        <Projects />
+      </main>
       <Footer />
     </div>
   );

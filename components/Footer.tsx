@@ -1,5 +1,4 @@
 import React from "react";
-import SeparatorHeader from "./SeparatorHeader";
 import { personalLinks } from "@/data/data";
 
 const Footer = () => {

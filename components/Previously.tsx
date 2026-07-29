@@ -22,7 +22,7 @@ const Previously = () => {
           defaultValue={slug(tabs[0].name)}
           className="flex items-start justify-center sm:flex-row"
         >
-          <TabsList className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
+          <TabsList aria-label="Experience" className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
             {tabs.map((tab) => (
               <TabsTrigger
                 key={slug(tab.name)}
@@ -61,7 +61,7 @@ const Previously = () => {
                   </div>
 
                   {technologies && (
-                    <ul className="mt-6 flex flex-wrap">
+                    <ul aria-label="Technologies used" className="mt-6 flex flex-wrap">
                       {technologies.map((item: string, i: number) => (
                         <li key={i} className="technology-pill">
                           {item}

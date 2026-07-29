@@ -48,7 +48,7 @@ const Hero = () => {
             </p>
           </div>
 
-          <ul className="grid grid-flow-col grid-rows-2 [&_li]:mb-2">
+          <ul aria-label="Contact and profile links" className="grid grid-flow-col grid-rows-2 [&_li]:mb-2">
             <li>
               <a
                 className="group hover-underline-outer link-arrow"

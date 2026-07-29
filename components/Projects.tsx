@@ -9,7 +9,7 @@ const TechPills = ({
   items: string[];
   className?: string;
 }) => (
-  <ul className={`flex flex-wrap ${className}`}>
+  <ul aria-label="Technologies used" className={`flex flex-wrap ${className}`}>
     {items.map((item) => (
       <li key={item} className="technology-pill">
         {item}

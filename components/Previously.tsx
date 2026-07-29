@@ -34,7 +34,7 @@ const Previously = () => {
             ))}
           </TabsList>
 
-          <div className="text-muted-foreground flex items-center justify-center sm:basis-3/4 sm:pt-[7px] sm:pl-4">
+          <div className="flex items-center justify-center sm:basis-3/4 sm:pt-[7px] sm:pl-4">
             {tabs.map(
               ({
                 time,

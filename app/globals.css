@@ -24,7 +24,7 @@ body {
 }
 
 @theme inline {
-  --font-mono: var(--font-fira-mono);
+  --font-mono: var(--font-fira-code);
   --font-title: var(--font-nunito);
 }
 

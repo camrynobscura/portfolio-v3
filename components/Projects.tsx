@@ -20,7 +20,7 @@ const TechPills = ({
 
 const ProjectLink = ({ href, label, project }: { href: string; label: string; project: string }) => (
   <p>
-    <a target="_blank" className="group hover-underline-outer" href={href}>
+    <a rel="noopener noreferrer" target="_blank" className="group hover-underline-outer" href={href}>
       <span className="hover-underline-inner">{label}</span>
       <span className="sr-only"> — {project}</span>
     </a>

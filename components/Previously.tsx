@@ -48,7 +48,7 @@ const Previously = () => {
                   <p className="mb-0 text-foreground/75 text-sm leading-tight">{time}</p>
                   <h3 className="mb-4">
                     {position} @{" "}
-                    <a target="_blank" className="hover-underline-outer group" href={link}>
+                    <a rel="noopener noreferrer" target="_blank" className="hover-underline-outer group" href={link}>
                       <span className="hover-underline-inner">{name}</span>
                     </a>
                   </h3>

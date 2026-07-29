@@ -7,7 +7,10 @@ const Footer = () => {
 
   return (
     <footer className="non-hero-section">
-      <ul aria-label="Contact and profile links" className="mb-6 flex flex-wrap justify-center [&_li]:px-2 [&_li]:py-1">
+      <ul
+        aria-label="Contact and profile links"
+        className="mb-6 flex flex-wrap justify-center [&_li]:px-2 [&_li]:py-1"
+      >
         <li>
           <a className="group hover-underline-outer" href={email}>
             <span className="hover-underline-inner">Contact</span>
@@ -15,6 +18,7 @@ const Footer = () => {
         </li>
         <li>
           <a
+            rel="noopener noreferrer"
             target="_blank"
             className="group hover-underline-outer"
             href={resume}
@@ -24,6 +28,7 @@ const Footer = () => {
         </li>
         <li>
           <a
+            rel="noopener noreferrer"
             target="_blank"
             className="group hover-underline-outer"
             href={linkedin}
@@ -33,6 +38,7 @@ const Footer = () => {
         </li>
         <li>
           <a
+            rel="noopener noreferrer"
             target="_blank"
             className="group hover-underline-outer"
             href={github}

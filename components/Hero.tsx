@@ -60,6 +60,7 @@ const Hero = () => {
             <li>
               <a
                 target="_blank"
+                rel="noopener noreferrer"
                 className="group hover-underline-outer link-arrow"
                 href={resume}
               >
@@ -69,6 +70,7 @@ const Hero = () => {
             <li>
               <a
                 target="_blank"
+                rel="noopener noreferrer"
                 className="group hover-underline-outer link-arrow"
                 href={linkedin}
               >
@@ -78,6 +80,7 @@ const Hero = () => {
             <li>
               <a
                 target="_blank"
+                rel="noopener noreferrer"
                 className="group hover-underline-outer link-arrow"
                 href={github}
               >

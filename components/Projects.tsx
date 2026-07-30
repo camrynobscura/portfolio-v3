@@ -48,7 +48,7 @@ const Projects = () => {
 
       {projectItems.map(
         (
-          { name, description, demo, article, source, technologies, img },
+          { name, description, demo, article, source, technologies, img, alt },
           id,
         ) => (
           <div key={id} className={`mb-6 rounded-xl ${img ? "sm:flex" : ""}`}>
@@ -56,7 +56,7 @@ const Projects = () => {
             {img && (
               <div className="rounded-t-xl sm:my-8 sm:mr-[-10%] sm:basis-[60%] sm:rounded-xl">
                 <Image
-                  alt={`Screenshot of ${name}`}
+                  alt={alt ?? `Screenshot of ${name}`}
                   quality={100}
                   src={img}
                   width={0}

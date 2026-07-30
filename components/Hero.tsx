@@ -37,7 +37,7 @@ const Hero = () => {
           <div className="*:mb-6 *:last:mb-0">
             <p>
               I&rsquo;m a Brooklyn-based designer and developer who builds
-              beautiful, accessible websites. I work mostly with React, Next.js,
+              beautiful and accessible websites and apps. I work mostly with React, Next.js,
               Javascript, CSS/SCSS, and PostgreSQL.
             </p>
             <p>

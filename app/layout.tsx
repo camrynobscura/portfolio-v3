@@ -17,7 +17,7 @@ const nunitoSans = Nunito_Sans({
 const siteName = "Camryn Pearson";
 const title = "Camryn Pearson — Designer & Developer";
 const description =
-  "Brooklyn-based designer and developer building beautiful, accessible websites with React, Javascript, Next.js, and PostgreSQL.";
+  "Brooklyn-based designer and developer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.";
 
 export const metadata: Metadata = {
   title,

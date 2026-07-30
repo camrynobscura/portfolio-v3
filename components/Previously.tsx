@@ -2,6 +2,7 @@ import React from "react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { experience as tabs } from "@/data/data";
 import SeparatorHeader from "./SeparatorHeader";
+import { parseLinks } from "@/lib/parseLinks";
 const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
 
 const Previously = () => {
@@ -61,7 +62,7 @@ const Previously = () => {
                   </h3>
                   <div className="*:mb-6 *:last:mb-0">
                     {content.map((item, i) => (
-                      <p key={i}>{item}</p>
+                      <p key={i}>{parseLinks(item)}</p>
                     ))}
                   </div>
 

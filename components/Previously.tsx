@@ -6,7 +6,11 @@ const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
 
 const Previously = () => {
   return (
-    <section aria-label="Previous Work History" className="non-hero-section" id="previously">
+    <section
+      aria-label="Previous Work History"
+      className="non-hero-section"
+      id="previously"
+    >
       {/* Header */}
       <SeparatorHeader title={"Previously"} />
 
@@ -22,12 +26,15 @@ const Previously = () => {
           defaultValue={slug(tabs[0].name)}
           className="flex items-start justify-center sm:flex-row"
         >
-          <TabsList aria-label="Experience" className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0">
+          <TabsList
+            aria-label="Experience"
+            className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0"
+          >
             {tabs.map((tab) => (
               <TabsTrigger
                 key={slug(tab.name)}
                 value={slug(tab.name)}
-                className="hover:border-foreground hover:bg-background hover:text-foreground mx-1 my-1 basis-1/2 cursor-pointer hover:border sm:my-1 sm:basis-full pt-1.5"
+                className="hover:border-foreground hover:bg-background hover:text-foreground mx-1 my-1 basis-1/2 cursor-pointer pt-1.5 hover:border sm:my-1 sm:basis-full"
               >
                 {tab.name}
               </TabsTrigger>
@@ -36,32 +43,33 @@ const Previously = () => {
 
           <div className="flex items-center justify-center sm:basis-3/4 sm:pt-[7px] sm:pl-4">
             {tabs.map(
-              ({
-                time,
-                link,
-                content,
-                name,
-                position,
-                technologies,
-              }) => (
+              ({ time, link, content, name, position, technologies }) => (
                 <TabsContent key={slug(name)} value={slug(name)}>
-                  <p className="mb-0 text-foreground/75 text-sm leading-tight">{time}</p>
+                  <p className="text-foreground/75 mb-0 text-sm leading-tight">
+                    {time}
+                  </p>
                   <h3 className="mb-4">
                     {position} @{" "}
-                    <a rel="noopener noreferrer" target="_blank" className="hover-underline-outer group" href={link}>
+                    <a
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      className="hover-underline-outer group"
+                      href={link}
+                    >
                       <span className="hover-underline-inner">{name}</span>
                     </a>
                   </h3>
                   <div className="*:mb-6 *:last:mb-0">
                     {content.map((item, i) => (
-                      <p key={i}>
-                        {item}
-                      </p>
+                      <p key={i}>{item}</p>
                     ))}
                   </div>
 
                   {technologies && (
-                    <ul aria-label="Technologies used" className="mt-6 flex flex-wrap">
+                    <ul
+                      aria-label="Technologies used"
+                      className="mt-6 flex flex-wrap"
+                    >
                       {technologies.map((item: string, i: number) => (
                         <li key={i} className="technology-pill">
                           {item}

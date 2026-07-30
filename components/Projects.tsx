@@ -18,9 +18,22 @@ const TechPills = ({
   </ul>
 );
 
-const ProjectLink = ({ href, label, project }: { href: string; label: string; project: string }) => (
+const ProjectLink = ({
+  href,
+  label,
+  project,
+}: {
+  href: string;
+  label: string;
+  project: string;
+}) => (
   <p>
-    <a rel="noopener noreferrer" target="_blank" className="group hover-underline-outer" href={href}>
+    <a
+      rel="noopener noreferrer"
+      target="_blank"
+      className="group hover-underline-outer"
+      href={href}
+    >
       <span className="hover-underline-inner">{label}</span>
       <span className="sr-only"> — {project}</span>
     </a>
@@ -79,9 +92,15 @@ const Projects = () => {
               </div>
 
               <div className="mb-4 flex flex-wrap [&_p]:mr-6 [&_p]:mb-2 [&_p]:last:mr-0">
-                {article && <ProjectLink href={article} label="Article" project={name} />}
-                {source && <ProjectLink href={source} label="Source" project={name} />}
-                {demo && <ProjectLink href={demo} label="Live" project={name}/>}
+                {article && (
+                  <ProjectLink href={article} label="Article" project={name} />
+                )}
+                {source && (
+                  <ProjectLink href={source} label="Source" project={name} />
+                )}
+                {demo && (
+                  <ProjectLink href={demo} label="Live" project={name} />
+                )}
               </div>
 
               {technologies && (

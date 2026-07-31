@@ -15,11 +15,6 @@ const Previously = () => {
       {/* Header */}
       <SeparatorHeader title={"Previously"} />
 
-      {/* <div className='relative flex py-5 items-center'>
-        <h2 className='pr-2'>Previously</h2>
-        <div className="flex-grow border-t border-2 border-foreground"></div>
-      </div> */}
-
       {/* Content */}
       <div>
         <Tabs

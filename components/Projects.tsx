@@ -57,7 +57,6 @@ const Projects = () => {
               <div className="rounded-t-xl sm:my-8 sm:mr-[-10%] sm:basis-[60%] sm:rounded-xl">
                 <Image
                   alt={alt ?? `Screenshot of ${name}`}
-                  quality={100}
                   src={img}
                   width={0}
                   height={0}

@@ -33,9 +33,6 @@ body {
   li {
     @apply font-mono text-base leading-5.5;
   }
-  /* a {
-    @apply font-[600] text-white/80;
-  } */
   h1 {
     @apply text-primary font-title text-3xl font-[700];
   }
@@ -87,8 +84,3 @@ body {
 button[data-state="active"] {
   @apply bg-foreground text-background border-foreground border-1;
 }
-
-/*
-* {
-  border: red 1px solid;
-} */

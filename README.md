@@ -4,7 +4,7 @@ Personal portfolio site, built as a single-page Next.js App Router app.
 
 ## Stack
 
-- [Next.js 15](https://nextjs.org) (App Router, Turbopack)
+- [Next.js 16](https://nextjs.org) (App Router, Turbopack)
 - React 19
 - Tailwind CSS v4 (CSS-first theme, no `tailwind.config`)
 - TypeScript
@@ -16,7 +16,7 @@ npm run dev       # dev server on :3000
 npm run build     # production build
 npm start         # serve the production build
 npm run lint      # eslint
-npx tsc --noEmit  # typecheck
+npm run typecheck # tsc --noEmit
 ```
 
 ## Content

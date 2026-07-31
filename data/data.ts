@@ -30,7 +30,7 @@ export const experience: myExperience[] = [
     content: [
       "As the web team's only dedicated frontend developer, I built and maintained responsive, standardized UI across Smile Train's domestic and international sites.",
       "Helped scope a full site rebuild (10+ sites, hundreds of pages), then worked with an outside agency on a major platform migration — contributing design input, content transfer, and post-launch fixes.",
-      "Designed and built Smile Train's [2023 online annual report](https://annualreport.smiletrain.org/2022), working closely with stakeholders to balance technical and UI/UX needs.",
+      "Designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022), working closely with stakeholders to balance technical and UI/UX needs.",
       "Also built an app for standardized email signatures, rolled out to 150+ staff.",
     ],
   },
@@ -111,7 +111,7 @@ export const projectItems: projectsItems[] = [
   {
     name: "Smile Train Annual Report",
     description: [
-      "I designed Smile Train's online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
+      "I designed Smile Train's 2022 online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
       "I worked with stakeholders across the org to balance technical and UI/UX needs.",
     ],
     demo: "https://annualreport.smiletrain.org/2022",

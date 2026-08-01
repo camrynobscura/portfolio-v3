@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SeparatorHeader from "./SeparatorHeader";
 import { projectItems } from "@/data/data";
+import { parseLinks } from "@/lib/parseLinks";
 
 const TechPills = ({
   items,
@@ -85,7 +86,7 @@ const Projects = () => {
                 <h3 className="mb-4">{name}</h3>
                 <div className="*:mb-6 *:last:mb-0">
                   {description.map((item, i) => (
-                    <p key={i}>{item}</p>
+                    <p key={i}>{parseLinks(item)}</p>
                   ))}
                 </div>
               </div>

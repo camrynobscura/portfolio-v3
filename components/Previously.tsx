@@ -8,12 +8,12 @@ const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
 const Previously = () => {
   return (
     <section
-      aria-label="Previous Work History"
+      aria-label="Experience"
       className="non-hero-section"
       id="previously"
     >
       {/* Header */}
-      <SeparatorHeader title={"Previously"} />
+      <SeparatorHeader title={"Experience"} />
 
       {/* Content */}
       <div>

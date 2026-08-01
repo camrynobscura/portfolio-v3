@@ -80,7 +80,3 @@ body {
     border-width: 0;
   }
 }
-
-button[data-state="active"] {
-  @apply bg-foreground text-background border-foreground border-1;
-}

@@ -59,8 +59,7 @@ const Projects = () => {
                 <Image
                   alt={alt ?? `Screenshot of ${name}`}
                   src={img}
-                  width={0}
-                  height={0}
+                  placeholder="blur"
                   sizes="100dvw"
                   style={{
                     width: "100%",

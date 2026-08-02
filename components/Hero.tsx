@@ -20,6 +20,7 @@ const Hero = () => {
             <img
               src="/glitch.gif"
               alt="Portrait of Camryn Pearson"
+              fetchPriority="high"
               style={{
                 width: "100%",
                 height: "350px",

@@ -1,3 +1,7 @@
+import stReportImg from "@/public/project-st-report.png";
+import codelingoImg from "@/public/project-codelingo.png";
+import { StaticImageData } from "next/image";
+
 export const personalLinks = {
   github: "https://github.com/camrynobscura",
   linkedin: "https://www.linkedin.com/in/camrynpearson/",
@@ -103,7 +107,7 @@ interface projectsItems {
   article?: string;
   source?: string;
   technologies: string[];
-  img: string;
+  img?: StaticImageData;
   alt?: string;
 }
 
@@ -118,7 +122,7 @@ export const projectItems: projectsItems[] = [
     article: "",
     source: "",
     technologies: ["React", "Tailwind", "Figma"],
-    img: "/project-st-report.png",
+    img: stReportImg,
     alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers"
   },
   {
@@ -131,7 +135,7 @@ export const projectItems: projectsItems[] = [
     article: "",
     source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Firebase", "React", "Redux", "Heroku"],
-    img: "/project-codelingo.png",
+    img: codelingoImg,
     alt: "Codelingo's dashboard showing four quiz levels, a coder stats panel, and a leaderboard ranking players by points"
   },
 
@@ -151,6 +155,5 @@ export const projectItems: projectsItems[] = [
       "OAuth",
       "Stripe API",
     ],
-    img: "",
   },
 ];

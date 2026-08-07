@@ -47,7 +47,7 @@ const Projects = () => {
       {/* Header */}
       <SeparatorHeader title={"Projects"} />
 
-      {projectItems.map(
+      {projectItems.filter((item) => item.visibility === "home").map(
         (
           { name, description, demo, article, source, technologies, img, alt },
           id,

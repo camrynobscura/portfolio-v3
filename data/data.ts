@@ -1,5 +1,6 @@
 import stReportImg from "@/public/project-st-report.png";
 import codelingoImg from "@/public/project-codelingo.png";
+import lastfmImg from "@/public/project-lastfm-match.png";
 import { StaticImageData } from "next/image";
 
 export const personalLinks = {
@@ -109,10 +110,24 @@ interface projectsItems {
   technologies: string[];
   img?: StaticImageData;
   alt?: string;
+  visibility: "home" | "all" | "hidden";
 }
 
 export const projectItems: projectsItems[] = [
   {
+    name: "Last.fm Match",
+    description: [
+      "A web app that scores how compatible two Last.fm users' music taste is and ranks the artists and tracks they share.",
+      "Built solo with React, Vite, and SCSS, proxying every API call through a Netlify function so the Last.fm key never reaches the browser, and audited it to WCAG 2.1 AA, scoring 100 in Lighthouse.",
+    ],
+    demo: "https://lastfm-match.netlify.app/",
+    article: "",
+    source: "",
+    technologies: ["React", "Vite", "SCSS", "Netlify Functions"],
+    img: lastfmImg,
+    alt: "Last.fm Match's input screen, with fields for two Last.fm usernames, a date range selector, and a Match button to compare their listening history",
+    visibility: "home"
+  },{
     name: "Smile Train Annual Report",
     description: [
       "I designed Smile Train's 2022 online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
@@ -123,7 +138,8 @@ export const projectItems: projectsItems[] = [
     source: "",
     technologies: ["React", "Tailwind", "Figma"],
     img: stReportImg,
-    alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers"
+    alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers",
+    visibility: "home"
   },
   {
     name: "Codelingo",
@@ -136,7 +152,8 @@ export const projectItems: projectsItems[] = [
     source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Firebase", "React", "Redux", "Heroku"],
     img: codelingoImg,
-    alt: "Codelingo's dashboard showing four quiz levels, a coder stats panel, and a leaderboard ranking players by points"
+    alt: "Codelingo's dashboard showing four quiz levels, a coder stats panel, and a leaderboard ranking players by points",
+    visibility: "home"
   },
 
   {
@@ -155,5 +172,6 @@ export const projectItems: projectsItems[] = [
       "OAuth",
       "Stripe API",
     ],
+    visibility: "hidden"
   },
 ];

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import SeparatorHeader from "./SeparatorHeader";
-import { projectItems } from "@/data/data";
+import { projects } from "@/data/data";
 import { parseLinks } from "@/lib/parseLinks";
 
 const TechPills = ({
@@ -47,7 +47,7 @@ const Projects = () => {
       {/* Header */}
       <SeparatorHeader title={"Projects"} />
 
-      {projectItems.filter((item) => item.visibility === "home").map(
+      {projects.filter((item) => item.visibility === "home").map(
         (
           { name, description, demo, article, source, technologies, img, alt },
           id,

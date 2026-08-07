@@ -10,7 +10,7 @@ export const personalLinks = {
   resume: "/Camryn_Pearson_Portfolio.pdf",
 };
 
-interface myExperience {
+interface Experience {
   name: string;
   time: string;
   link: string;
@@ -19,7 +19,7 @@ interface myExperience {
   content: string[];
 }
 
-export const experience: myExperience[] = [
+export const experience: Experience[] = [
   {
     name: "Smile Train",
     time: "2019-2023",
@@ -101,7 +101,7 @@ export const experience: myExperience[] = [
   },
 ];
 
-interface projectsItems {
+interface Project {
   name: string;
   description: string[];
   demo?: string;
@@ -113,12 +113,12 @@ interface projectsItems {
   visibility: "home" | "all" | "hidden";
 }
 
-export const projectItems: projectsItems[] = [
+export const projects: Project[] = [
   {
     name: "Last.fm Match",
     description: [
       "A web app that scores how compatible two Last.fm users' music taste is and ranks the artists and tracks they share.",
-      "Built solo with React, Vite, and SCSS, proxying every API call through a Netlify function so the Last.fm key never reaches the browser, and audited it to WCAG 2.1 AA, scoring 100 in Lighthouse.",
+      "Built solo with React, Vite, and SCSS. Every API call is proxied through a Netlify function so the Last.fm key never reaches the browser. WCAG 2.2 AA audited with a 100 Lighthouse score.",
     ],
     demo: "https://lastfm-match.netlify.app/",
     article: "",

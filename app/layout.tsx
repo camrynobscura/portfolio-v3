@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Fira_Code, Nunito_Sans } from "next/font/google";
-import { personalLinks } from "@/data/data";
+import { personalLinks, site } from "@/data/data";
 import "./globals.css";
 
 const firaCode = Fira_Code({
@@ -16,11 +16,6 @@ const nunitoSans = Nunito_Sans({
   weight: "variable",
 });
 
-const siteName = "Camryn Pearson";
-const title = "Camryn Pearson — Designer & Developer";
-const description =
-  "Brooklyn-based designer and developer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.";
-
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -31,24 +26,24 @@ const personJsonLd = {
 };
 
 export const metadata: Metadata = {
-  title,
-  description,
+  title: site.title,
+  description: site.description,
   metadataBase: new URL("https://www.camrynpearson.com/"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title,
-    description,
+    title: site.title,
+    description: site.description,
     url: "/",
-    siteName,
+    siteName: site.name,
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title,
-    description,
+    title: site.title,
+    description: site.description,
   },
 };
 

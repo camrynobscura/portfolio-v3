@@ -3,6 +3,13 @@ import codelingoImg from "@/public/project-codelingo.png";
 import lastfmImg from "@/public/project-lastfm-match.png";
 import { StaticImageData } from "next/image";
 
+export const site = {
+  name: "Camryn Pearson",
+  title: "Camryn Pearson — Designer & Developer",
+  description:
+    "Brooklyn-based designer and developer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.",
+};
+
 export const personalLinks = {
   github: "https://github.com/camrynobscura",
   linkedin: "https://www.linkedin.com/in/camrynpearson/",
@@ -10,7 +17,7 @@ export const personalLinks = {
   resume: "/Camryn_Pearson_Portfolio.pdf",
 };
 
-interface Experience {
+export interface Experience {
   name: string;
   time: string;
   link: string;
@@ -101,7 +108,7 @@ export const experience: Experience[] = [
   },
 ];
 
-interface Project {
+export interface Project {
   name: string;
   description: string[];
   demo?: string;
@@ -121,8 +128,6 @@ export const projects: Project[] = [
       "Built solo with React, Vite, and SCSS. Every API call is proxied through a Netlify function so the Last.fm key never reaches the browser. WCAG 2.2 AA audited with a 100 Lighthouse score.",
     ],
     demo: "https://lastfm-match.netlify.app/",
-    article: "",
-    source: "",
     technologies: ["React", "Vite", "SCSS", "Netlify Functions"],
     img: lastfmImg,
     alt: "Last.fm Match's input screen, with fields for two Last.fm usernames, a date range selector, and a Match button to compare their listening history",
@@ -134,8 +139,6 @@ export const projects: Project[] = [
       "I worked with stakeholders across the org to balance technical and UI/UX needs.",
     ],
     demo: "https://annualreport.smiletrain.org/2022",
-    article: "",
-    source: "",
     technologies: ["React", "Tailwind", "Figma"],
     img: stReportImg,
     alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers",
@@ -147,8 +150,6 @@ export const projects: Project[] = [
       "A Duolingo-like progressive web app that quizzes you on your Javascript knowledge, and lets you compete with friends and rack up points to climb live leaderboard.",
       "Built with a 4-person team — I led the visual design and front-end build using React and Redux, while the backend ran on Firebase's Realtime Database.",
     ],
-    demo: "",
-    article: "",
     source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Firebase", "React", "Redux", "Heroku"],
     img: codelingoImg,
@@ -163,8 +164,6 @@ export const projects: Project[] = [
       "I designed and styled the frontend with CSS and implemented the component flow using React. We configured authentication with OAuth and a payment system with Stripe's API.",
     ],
     source: "https://github.com/OxNeptune/graceShopper",
-    demo: "",
-    article: "",
     technologies: [
       "React",
       "PostgreSQL",

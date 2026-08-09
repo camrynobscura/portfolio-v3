@@ -9,8 +9,19 @@
 body {
   background: var(--background);
   color: var(--foreground);
-
   font-family: var(--font-fira-code);
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
 }
 
 @theme {
@@ -19,11 +30,14 @@ body {
 
   --color-primary: rgb(227, 120, 163);
   --color-project-card: rgb(28, 36, 45);
+
+  --text-base: 1rem;
 }
 
 @theme inline {
   --font-mono: var(--font-fira-code);
-  --font-title: var(--font-nunito);
+  --font-secondary-title: var(--font-nunito);
+  --font-title: var(--font-instrument-serif);
 }
 
 @layer base {
@@ -34,16 +48,16 @@ body {
     @apply font-mono text-base leading-5.5;
   }
   h1 {
-    @apply text-primary font-title text-3xl font-[700];
+    @apply text-primary font-title text-[2.5rem] font-semibold tracking-wider;
   }
   h2 {
-    @apply text-primary font-title text-2xl font-[800];
+    @apply text-primary font-title text-[2.5rem] font-semibold;
   }
   h3 {
-    @apply font-title text-xl font-[700] text-white/85;
+    @apply font-secondary-title text-[1.4rem] font-semibold text-white/85;
   }
   .non-hero-section {
-    @apply flex w-full max-w-4xl flex-col p-4 sm:p-6;
+    @apply flex w-full max-w-[940px] flex-col p-4 sm:p-6;
   }
   :focus-visible {
     outline: 3px solid var(--color-foreground);

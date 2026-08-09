@@ -1,8 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Fira_Code, Nunito_Sans } from "next/font/google";
+import { Fira_Code, Nunito_Sans, Instrument_Serif} from "next/font/google";
 import { personalLinks, site } from "@/data/data";
 import "./globals.css";
+
+const instrumentSerif = Instrument_Serif({
+  variable: "--font-instrument-serif",
+  subsets: ["latin"],
+  weight: ["400"],
+  style: ["normal", "italic"],
+});
 
 const firaCode = Fira_Code({
   variable: "--font-fira-code",
@@ -59,7 +66,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${nunitoSans.variable} ${firaCode.variable} antialiased`}
+        className={`${nunitoSans.variable} ${firaCode.variable} ${instrumentSerif.variable} antialiased`}
       >
         <script
           type="application/ld+json"

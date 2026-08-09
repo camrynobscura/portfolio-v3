@@ -47,9 +47,12 @@ const Footer = () => {
         </li>
       </ul>
 
-      <div className="flex justify-center">
+      <div className="flex justify-center flex-col">
         <p className="text-foreground/60 text-center text-sm">
           Made with &lt;3 in Brooklyn
+        </p>
+        <p className="text-foreground/60 text-center text-sm">
+          Copywrite Camryn Pearson
         </p>
       </div>
     </footer>

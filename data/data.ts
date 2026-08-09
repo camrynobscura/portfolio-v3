@@ -40,10 +40,8 @@ export const experience: Experience[] = [
       "React",
     ],
     content: [
-      "As the web team's only dedicated frontend developer, I built and maintained responsive, standardized UI across Smile Train's domestic and international sites.",
-      "Helped scope a full site rebuild (10+ sites, hundreds of pages), then worked with an outside agency on a major platform migration — contributing design input, content transfer, and post-launch fixes.",
-      "Designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022), working closely with stakeholders to balance technical and UI/UX needs.",
-      "Also built an app for standardized email signatures, rolled out to 150+ staff.",
+      "I was the sole frontend developer at Smile Train, a global non-profit that provides free cleft lip and palate surgery to children. I built and maintained the UI across their domestic and international sites, keeping things consistent across a large footprint. I also helped scope a full site rebuild, working with an outside agency on the platform migration that followed.",
+      "I designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022), working closely with stakeholders to balance technical and UI/UX needs, and made an internal app for our staff to help generate and standardize email signatures."
     ],
   },
   {
@@ -60,7 +58,6 @@ export const experience: Experience[] = [
     ],
     content: [
       "I spent 4 months in the Grace Hopper program at Fullstack Academy in NYC, studying fullstack software development. The program focused on Javascript, Node.js, React, Redux, Express, PostgreSQL, Sequelize, Mocha & Chai, and CSS.",
-      "Built Codelingo with a 4-person team — a quiz app that teaches JavaScript — and also helped build a fullstack e-commerce site.",
     ],
   },
   {
@@ -70,8 +67,7 @@ export const experience: Experience[] = [
     position: "Health & Human Rights Division Intern",
     content: [
       "Contributed writing, editing, and research to reports on [the mining industry in Malawi](https://www.hrw.org/report/2016/09/27/they-destroyed-everything/mining-and-human-rights-malawi) and [the property rights of widows in Zimbabwe](https://www.hrw.org/report/2017/01/24/you-will-get-nothing/violations-property-and-inheritance-rights-widows-zimbabwe).",
-      "I researched climate change and human rights issues in the Arctic for potential HRW report.",
-      "I also helped draft advocacy letters to governments and UN agencies.",
+      "I researched climate change and human rights issues in the Arctic for potential HRW report and also helped draft advocacy letters to governments and UN agencies.",
     ],
   },
   {
@@ -81,9 +77,8 @@ export const experience: Experience[] = [
     position: "MGA Student",
     technologies: ["R", "RStudio"],
     content: [
-      "As a graduate consultant, I worked with the City of Toronto and my graduate capstone group to write a 40-page report exploring alternative financing for low-carbon resilience initiatives.",
-      "I also contributed research on the Montreal Protocol to a G7 compliance report.",
-      "Included a course on applying qualitative and quantitative methods to conduct research for policy purposes, using R and RStudio.",
+      "I received a Master of Global Affairs from The Munk School at the University of Toronto. For my capstone I worked in a graduate team with the City of Toronto to research alternative financing for low-carbon resilience initiatives.",
+      "I also contributed some research on the Montreal Protocol to a G7 compliance report, and took a course on applying qualitative and quantitative methods to conduct research for policy purposes, using R and RStudio.",
     ],
   },
   {
@@ -103,7 +98,7 @@ export const experience: Experience[] = [
     link: "https://www.ucdavis.edu/",
     position: "Student",
     content: [
-      "I double-majored in History and International Relations at UC Davis, and studied abroad in Melbourne and Geneva — including a summer studying global inequality in Geneva.",
+      "I double-majored in History and International Relations at UC Davis. I also studied abroad at the University of Melbourne and did a summer abroad program studying global inequality in Geneva.",
     ],
   },
 ];
@@ -118,6 +113,7 @@ export interface Project {
   img?: StaticImageData;
   alt?: string;
   visibility: "home" | "all" | "hidden";
+  time: string;
 }
 
 export const projects: Project[] = [
@@ -128,10 +124,11 @@ export const projects: Project[] = [
       "Built solo with React, Vite, and SCSS. Every API call is proxied through a Netlify function so the Last.fm key never reaches the browser. WCAG 2.2 AA audited with a 100 Lighthouse score.",
     ],
     demo: "https://lastfm-match.netlify.app/",
-    technologies: ["React", "Vite", "SCSS", "Netlify Functions"],
+    technologies: ["React", "Vite", "SCSS"],
     img: lastfmImg,
     alt: "Last.fm Match's input screen, with fields for two Last.fm usernames, a date range selector, and a Match button to compare their listening history",
-    visibility: "home"
+    visibility: "home",
+    time: "2026"
   },{
     name: "Smile Train Annual Report",
     description: [
@@ -142,7 +139,8 @@ export const projects: Project[] = [
     technologies: ["React", "Tailwind", "Figma"],
     img: stReportImg,
     alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers",
-    visibility: "home"
+    visibility: "home",
+    time: "2023"
   },
   {
     name: "Codelingo",
@@ -154,7 +152,8 @@ export const projects: Project[] = [
     technologies: ["Firebase", "React", "Redux", "Heroku"],
     img: codelingoImg,
     alt: "Codelingo's dashboard showing four quiz levels, a coder stats panel, and a leaderboard ranking players by points",
-    visibility: "home"
+    visibility: "home",
+    time: "2019"
   },
 
   {
@@ -171,6 +170,7 @@ export const projects: Project[] = [
       "OAuth",
       "Stripe API",
     ],
-    visibility: "hidden"
+    visibility: "hidden",
+    time: "2019"
   },
 ];

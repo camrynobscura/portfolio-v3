@@ -48,13 +48,13 @@ body::before {
     @apply font-mono text-base leading-5.5;
   }
   h1 {
-    @apply text-primary font-title text-[2.5rem] font-semibold tracking-wider;
+    @apply text-primary font-title text-[3.5rem] font-semibold tracking-wider;
   }
   h2 {
-    @apply text-primary font-title text-[2.5rem] font-semibold;
+    @apply text-primary font-title text-[3rem] font-semibold;
   }
   h3 {
-    @apply font-secondary-title text-[1.4rem] font-semibold text-white/85;
+    @apply font-secondary-title text-[1.3rem] font-semibold text-white/85;
   }
   .non-hero-section {
     @apply flex w-full max-w-[940px] flex-col p-4 sm:p-6;

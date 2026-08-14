@@ -12,6 +12,7 @@ const Hero = () => {
       <div className="flex min-h-min flex-col sm:flex-row sm:items-center">
         {/* hero image */}
         <div className="h-auto pb-4 pt-0.5 mix-blend-screen motion-reduce:mix-blend-normal sm:basis-1/2 sm:self-start sm:pt-3.5 sm:pr-6 sm:pb-0">
+
           <picture>
             <source
               srcSet="/profile.jpg"
@@ -37,17 +38,12 @@ const Hero = () => {
 
           <div className="*:mb-6 *:last:mb-0 mb-6">
             <p>
-              I&rsquo;m a developer based in Brooklyn, working at
-              the intersection of design, code, and data visualization. I build
-              accessible and  mission-driven digital experiences with React, Typescript, and CSS.
+              I&rsquo;m a developer and designer based in Brooklyn, building
+              accessible and mission-driven digital experiences.
             </p>
             <p>
-              Currently looking for a collaborative team doing work that
-              matters. Feel free to{" "}
-              <a className="inline-link" href={email}>
-                reach out
-              </a>{" "}
-              if that sounds like you, or if you just want to say hi.
+              I&rsquo;m currently looking for a collaborative team doing work that
+              matters. Reach out if that sounds like you, or if you just want to say hi.
             </p>
           </div>
 

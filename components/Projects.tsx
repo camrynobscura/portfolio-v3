@@ -108,10 +108,9 @@ const Projects = () => {
             id,
           ) => (
             <div key={id} className={`mb-6 rounded-xl ${img ? "sm:flex" : ""}`}>
-
               {/* Image Section */}
               {img && (
-                <div className="rounded-t-xl sm:my-8 sm:mr-[-10%] sm:basis-[60%] sm:rounded-xl">
+                <div className="rounded-t-xl hover:brightness-90 brightness-80 sm:my-8 sm:mr-[-5%] sm:basis-[60%] sm:rounded-xl">
                   <ProjectImage img={img} alt={alt} name={name} demo={demo} />
                   <div className="mt-[-10%] hidden sm:mt-0 sm:mr-[16%] sm:block sm:pt-3">
                     {technologies && <TechPills items={technologies} />}
@@ -121,7 +120,7 @@ const Projects = () => {
 
               {/* Text Section */}
               <div
-                className={`rounded-b-xl p-6 backdrop-blur-sm sm:basis-[50%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20 ${
+                className={`h-full rounded-b-xl p-6 backdrop-blur-sm sm:basis-[55%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20 ${
                   img ? "bg-project-card/95" : "bg-project-card/75 rounded-xl"
                 }`}
               >
@@ -137,7 +136,7 @@ const Projects = () => {
                   </div>
                 </div>
 
-                <div className="mb-4 flex flex-wrap [&_p]:mr-6 [&_p]:mb-2 [&_p]:last:mr-0">
+                <div className="mb-4 flex flex-wrap [&_p]:mr-4 [&_p]:mb-2 [&_p]:last:mr-0">
                   {article && (
                     <ProjectLink
                       href={article}
@@ -146,10 +145,10 @@ const Projects = () => {
                     />
                   )}
                   {source && (
-                    <ProjectLink href={source} label="Source" project={name} />
+                    <ProjectLink href={source} label="Code" project={name} />
                   )}
                   {demo && (
-                    <ProjectLink href={demo} label="Live" project={name} />
+                    <ProjectLink href={demo} label="Site" project={name} />
                   )}
                 </div>
 

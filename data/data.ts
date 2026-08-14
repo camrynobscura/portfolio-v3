@@ -78,7 +78,7 @@ export const experience: Experience[] = [
     technologies: ["R", "RStudio"],
     content: [
       "I received a Master of Global Affairs from The Munk School at the University of Toronto. For my capstone I worked in a graduate team with the City of Toronto to research alternative financing for low-carbon resilience initiatives.",
-      "I also contributed some research on the Montreal Protocol to a G7 compliance report, and took a course on applying qualitative and quantitative methods to conduct research for policy purposes, using R and RStudio.",
+      "I also contributed some research on the Montreal Protocol to a G7 compliance report, and took a course on applying qualitative and quantitative methods to conduct research for policy purposes using R and RStudio.",
     ],
   },
   {
@@ -120,8 +120,7 @@ export const projects: Project[] = [
   {
     name: "Last.fm Match",
     description: [
-      "A web app that scores how compatible two Last.fm users' music taste is and ranks the artists and tracks they share.",
-      "Built solo with React, Vite, and SCSS. Every API call is proxied through a Netlify function so the Last.fm key never reaches the browser. WCAG 2.2 AA audited with a 100 Lighthouse score.",
+      "A web app that scores how compatible two Last.fm users' music taste is and ranks the artists and tracks they share, using the Last.fm API.",
     ],
     demo: "https://lastfm-match.netlify.app/",
     technologies: ["React", "Vite", "SCSS"],
@@ -133,9 +132,9 @@ export const projects: Project[] = [
     name: "Smile Train Annual Report",
     description: [
       "I designed Smile Train's 2022 online annual report in Figma, and built it out using React, Tailwind, and CSS animations.",
-      "I worked with stakeholders across the org to balance technical and UI/UX needs.",
     ],
     demo: "https://annualreport.smiletrain.org/2022",
+    source: "https://github.com/camrynobscura/lastfm-match",
     technologies: ["React", "Tailwind", "Figma"],
     img: stReportImg,
     alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers",
@@ -145,8 +144,8 @@ export const projects: Project[] = [
   {
     name: "Codelingo",
     description: [
-      "A Duolingo-like progressive web app that quizzes you on your Javascript knowledge, and lets you compete with friends and rack up points to climb live leaderboard.",
-      "Built with a 4-person team — I led the visual design and front-end build using React and Redux, while the backend ran on Firebase's Realtime Database.",
+      "A Duolingo-like web app that quizzes you on your Javascript knowledge, and lets you compete with friends and earn points to climb a live leaderboard.",
+      "Built with a 4-person team — I led the visual design and front-end build.",
     ],
     source: "https://github.com/code-lingo/code-lingo",
     technologies: ["Firebase", "React", "Redux", "Heroku"],

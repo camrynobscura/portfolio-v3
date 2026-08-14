@@ -5,9 +5,11 @@
   --foreground: rgb(200, 200, 200);
   color-scheme: dark;
 }
-
+/* //(#391bfe  */
 body {
-  background: var(--background);
+  background: rgb(16, 13, 18);
+  /* background: linear-gradient(90deg, var(--background) 4px, transparent 1%) center, linear-gradient(rgb(35, 2, 60) 4px, transparent 1%) center, #3f3f3f; */
+  /* background-size: 5px 5px; */
   color: var(--foreground);
   font-family: var(--font-fira-code);
   position: relative;
@@ -29,7 +31,7 @@ body::before {
   --color-foreground: var(--foreground);
 
   --color-primary: rgb(227, 120, 163);
-  --color-project-card: rgb(28, 36, 45);
+  --color-project-card: rgb(37, 32, 45);
 
   --text-base: 1rem;
 }

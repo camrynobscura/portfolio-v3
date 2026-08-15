@@ -75,7 +75,7 @@ body::before {
     @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 font-[600] text-white/80 underline decoration-2 underline-offset-7 transition-all duration-150 ease-out group-hover:bg-[length:100%_3px];
   }
   .technology-pill {
-    @apply border-primary mr-2 mb-2 rounded-xl border-1 px-3 py-1 text-xs font-[700] tracking-tighter last-of-type:mr-0;
+    @apply border-primary mr-2 mb-2 border-1 px-3 py-1 text-xs font-[700] tracking-tighter last-of-type:mr-0;
   }
   .inline-link {
     @apply hover:decoration-primary underline decoration-1 underline-offset-4;
@@ -83,6 +83,10 @@ body::before {
   .link-arrow::after {
     content: "↗" / "";
     padding-left: 0.25rem;
+    font-family: var(--font-fira-code);
+    font-size: 1rem;
+    font-weight: 400;
+    margin-left: 4px;
   }
   .sr-only {
     position: absolute;

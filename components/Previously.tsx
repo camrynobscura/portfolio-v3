@@ -49,7 +49,7 @@ const Previously = () => {
                     <a
                       rel="noopener noreferrer"
                       target="_blank"
-                      className="hover-underline-outer group"
+                      className="hover-underline-outer group link-arrow"
                       href={link}
                     >
                       <span className="hover-underline-inner">{name}</span>

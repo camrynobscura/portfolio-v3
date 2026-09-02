@@ -40,8 +40,8 @@ export const experience: Experience[] = [
       "React",
     ],
     content: [
-      "I was the sole frontend developer at Smile Train, a global non-profit that provides free cleft lip and palate surgery to children. I built and maintained the UI across their domestic and international sites, keeping things consistent across a large footprint. I also helped scope a full site rebuild, working with an outside agency on the platform migration that followed.",
-      "I designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022), working closely with stakeholders to balance technical and UI/UX needs, and made an internal app for our staff to help generate and standardize email signatures."
+      "I was the sole frontend developer at Smile Train, a global non-profit that provides free cleft lip and palate surgery to children. I built and maintained the UI across their domestic and international sites, abd helped scope a full site rebuild, working with an outside agency on the platform migration.",
+      "I designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022) and made an internal React app for our staff to help generate and standardize email signatures."
     ],
   },
   {

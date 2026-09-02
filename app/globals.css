@@ -59,7 +59,7 @@ body::before {
     @apply font-secondary-title text-[1.3rem] font-semibold text-white/85;
   }
   .non-hero-section {
-    @apply flex w-full max-w-[940px] flex-col p-4 sm:p-6;
+    @apply flex w-full max-w-[940px] flex-col px-4 sm:px-6 py-6 sm:py-10;
   }
   :focus-visible {
     outline: 3px solid var(--color-foreground);
@@ -69,10 +69,10 @@ body::before {
 
 @layer utilities {
   .hover-underline-outer {
-    @apply transition-all duration-150 ease-in-out;
+    @apply transition-[background-size] duration-150 ease-in-out;
   }
   .hover-underline-inner {
-    @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 font-[600] text-white/80 underline decoration-2 underline-offset-7 transition-all duration-150 ease-out group-hover:bg-[length:100%_3px];
+    @apply decoration-primary from-primary to-primary bg-gradient-to-r bg-[length:0%_3px] bg-left-bottom bg-no-repeat pb-1 font-[600] text-white/80 underline decoration-2 underline-offset-7 transition-[background-size] duration-150 ease-out group-hover:bg-[length:100%_3px];
   }
   .technology-pill {
     @apply border-primary mr-2 mb-2 border-1 px-3 py-1 text-xs font-[700] tracking-tighter last-of-type:mr-0;

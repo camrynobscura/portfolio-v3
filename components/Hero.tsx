@@ -11,8 +11,7 @@ const Hero = () => {
     >
       <div className="flex min-h-min flex-col sm:flex-row sm:items-center">
         {/* hero image */}
-        <div className="h-auto pb-4 pt-0.5 mix-blend-screen motion-reduce:mix-blend-normal sm:basis-1/2 sm:self-start sm:pt-3.5 sm:pr-6 sm:pb-0">
-
+        <div className="h-auto pt-0.5 pb-4 mix-blend-screen motion-reduce:mix-blend-normal sm:basis-1/2 sm:self-start sm:pt-3.5 sm:pr-6 sm:pb-0">
           <picture>
             <source
               srcSet="/profile.jpg"
@@ -27,6 +26,8 @@ const Hero = () => {
                 height: "350px",
                 objectFit: "cover",
                 borderRadius: "12px",
+                WebkitTransform: "translateZ(0)",
+                transform: "translateZ(0)",
               }}
             />
           </picture>
@@ -36,14 +37,15 @@ const Hero = () => {
         <div className="pl-0 *:last:mb-0 sm:basis-1/2 sm:pl-3">
           <h1 className="mb-3">Hi, I&rsquo;m Camryn.</h1>
 
-          <div className="*:mb-6 *:last:mb-0 mb-6">
+          <div className="mb-6 *:mb-6 *:last:mb-0">
             <p>
               I&rsquo;m a developer and designer based in Brooklyn, building
               accessible and mission-driven digital experiences.
             </p>
             <p>
-              I&rsquo;m currently looking for a collaborative team doing work that
-              matters. Reach out if that sounds like you, or if you just want to say hi.
+              I&rsquo;m currently looking for a collaborative team doing work
+              that matters. Reach out if that sounds like you, or if you just
+              want to say hi.
             </p>
           </div>
 

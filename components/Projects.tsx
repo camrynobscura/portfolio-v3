@@ -109,7 +109,7 @@ const Projects = () => {
           ) => (
             <div
               key={id}
-              className={`mb-10 rounded-xl sm:mb-12 ${img ? "sm:flex" : ""}`}
+              className={`rounded-xl mb-10 last:mb-0 sm:mb-12 sm:last:mb-0  ${img ? "sm:flex" : ""}`}
             >
               {/* Image Section */}
               {img && (

@@ -8,8 +8,8 @@ export default function Home() {
     <div className="flex flex-col items-center">
       <main className="flex w-full flex-col items-center">
         <Hero />
-        <Previously />
         <Projects />
+        <Previously />
       </main>
       <Footer />
     </div>

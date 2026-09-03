@@ -8,12 +8,12 @@ const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
 const Previously = () => {
   return (
     <section
-      aria-label="Experience"
+      aria-label="Previously"
       className="non-hero-section"
       id="previously"
     >
       {/* Header */}
-      <SeparatorHeader title={"Experience"} />
+      <SeparatorHeader title={"Previously"} />
 
       {/* Content */}
       <div>
@@ -23,7 +23,7 @@ const Previously = () => {
           className="flex items-start justify-center sm:flex-row"
         >
           <TabsList
-            aria-label="Experience"
+            aria-label="Previously"
             className="border-foreground mb-4 flex h-auto flex-wrap border-1 sm:my-0 sm:basis-1/4 sm:flex-col sm:items-end sm:border-0"
           >
             {tabs.map((tab) => (

@@ -39,7 +39,7 @@ const Hero = () => {
 
           <div className="mb-6 *:mb-6 *:last:mb-0">
             <p>
-              I&rsquo;m a developer and designer based in Brooklyn, building
+              I&rsquo;m a software engineer based in Brooklyn, building
               accessible and mission-driven digital experiences.
             </p>
             <p>

@@ -1,20 +1,21 @@
 import stReportImg from "@/public/project-st-report.png";
 import codelingoImg from "@/public/project-codelingo.png";
 import lastfmImg from "@/public/project-lastfm-match.png";
+import shadewalkerImg from "@/public/project-shadewalker.png";
 import { StaticImageData } from "next/image";
 
 export const site = {
   name: "Camryn Pearson",
-  title: "Camryn Pearson — Designer & Developer",
+  title: "Camryn Pearson — Software Engineer",
   description:
-    "Brooklyn-based designer and developer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.",
+    "Brooklyn-based software engineer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.",
 };
 
 export const personalLinks = {
   github: "https://github.com/camrynobscura",
   linkedin: "https://www.linkedin.com/in/camrynpearson/",
   email: "mailto:camrynpearson@gmail.com",
-  resume: "/Camryn_Pearson_Portfolio.pdf",
+  resume: "/Camryn_Pearson_Resume.pdf",
 };
 
 export interface Experience {
@@ -118,9 +119,21 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "Shade Walker",
+    description: [
+      "An NYC walking router that finds the shadiest path to get to your destination. You select shade priority to increase shade on your route by taking small detours.", "It uses NYC Open Data's live tree records (~900,000 trees) to derive shade scores for each block, and combines that with OpenStreetMap's sidewalk network to compute the routes.",
+    ],
+    demo: "https://shadewalker.nyc/",
+    technologies: ["Python", "TypeScript", "React", "FastAPI", "Leaflet"],
+    img: shadewalkerImg,
+    alt: "Last.fm Match's input screen, with fields for two Last.fm usernames, a date range selector, and a Match button to compare their listening history",
+    visibility: "home",
+    time: "2026"
+  },
+  {
     name: "Last.fm Match",
     description: [
-      "A web app that scores how compatible two Last.fm users' music taste is and ranks the artists and tracks they share, using the Last.fm API.",
+      "A web app that scores two Last.fm user's musical compatibility and ranks the artists and tracks they share, using the Last.fm API.",
     ],
     demo: "https://lastfm-match.netlify.app/",
     technologies: ["React", "Vite", "SCSS"],
@@ -151,7 +164,7 @@ export const projects: Project[] = [
     technologies: ["Firebase", "React", "Redux", "Heroku"],
     img: codelingoImg,
     alt: "Codelingo's dashboard showing four quiz levels, a coder stats panel, and a leaderboard ranking players by points",
-    visibility: "home",
+    visibility: "hidden",
     time: "2019"
   },
 

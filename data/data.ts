@@ -124,7 +124,7 @@ export const projects: Project[] = [
       "An NYC walking router that finds the shadiest path to get to your destination. You select shade priority to increase shade on your route by taking small detours.", "It uses NYC Open Data's live tree records (~900,000 trees) to derive shade scores for each block, and combines that with OpenStreetMap's sidewalk network to compute the routes.",
     ],
     demo: "https://shadewalker.nyc/",
-    technologies: ["Python", "TypeScript", "React", "FastAPI", "Leaflet"],
+    technologies: ["Python", "TypeScript", "React", "FastAPI"],
     img: shadewalkerImg,
     alt: "Shade Walker's route screen, with a NYC map plotting the shadiest walking route in green against the fastest route in pink, and a side panel showing start and end addresses, a shade-priority selector, and route stats for distance, time, percent shaded, and tree count",
     visibility: "home",

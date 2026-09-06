@@ -126,7 +126,7 @@ export const projects: Project[] = [
     demo: "https://shadewalker.nyc/",
     technologies: ["Python", "TypeScript", "React", "FastAPI", "Leaflet"],
     img: shadewalkerImg,
-    alt: "Last.fm Match's input screen, with fields for two Last.fm usernames, a date range selector, and a Match button to compare their listening history",
+    alt: "Shade Walker's route screen, with a NYC map plotting the shadiest walking route in green against the fastest route in pink, and a side panel showing start and end addresses, a shade-priority selector, and route stats for distance, time, percent shaded, and tree count",
     visibility: "home",
     time: "2026"
   },

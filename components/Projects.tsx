@@ -91,16 +91,14 @@ const Projects = () => {
             >
               {/* Image Section */}
               {img && (
-                <div className="rounded-t-xl brightness-80 hover:brightness-90 sm:my-8 sm:mr-[-5%] sm:basis-[50%] sm:rounded-xl">
+                <div className="brightness-85 hover:brightness-90 sm:my-8 sm:mr-[-5%] sm:basis-[50%]">
                   <ProjectImage img={img} alt={alt} name={name} demo={demo} />
                 </div>
               )}
 
               {/* Text Section */}
               <div
-                className={`flex h-auto flex-col justify-between rounded-b-xl p-6 backdrop-blur-sm sm:basis-[55%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20 ${
-                  img ? "bg-project-card/90" : "bg-project-card/75 rounded-xl"
-                }`}
+                className={`flex h-auto flex-col justify-between rounded-b-xl py-6 sm:p-6 backdrop-blur-sm sm:basis-[55%] sm:rounded-xl sm:p-10 sm:drop-shadow-lg sm:drop-shadow-black/20 sm:bg-project-card/90`}
               >
                 <div className="mb-6">
                   <p className="text-foreground/75 mb-0 text-sm leading-tight">

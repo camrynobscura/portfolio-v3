@@ -37,14 +37,15 @@ const Previously = () => {
             ))}
           </TabsList>
 
-          <div className="grid sm:basis-3/4 sm:pt-[7px] sm:pl-4">
+          <div className="sm:grid sm:basis-3/4 sm:pt-[7px] sm:pl-4">
             {tabs.map(
               ({ time, link, content, name, position, technologies }) => (
                 <TabsContent
                   forceMount
                   key={slug(name)}
                   value={slug(name)}
-                  className="col-start-1 row-start-1 data-[state=inactive]:invisible"
+                  className="data-[state=inactive]:hidden sm:col-start-1 sm:row-start-1 sm:data-[state=inactive]:block sm:data-[state=inactive]:invisible"
+
                 >
                   <p className="text-foreground/75 mb-0 text-sm leading-tight">
                     {time}

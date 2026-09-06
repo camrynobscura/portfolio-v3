@@ -19,28 +19,6 @@ const TechPills = ({
   </ul>
 );
 
-const ProjectLink = ({
-  href,
-  label,
-  project,
-}: {
-  href: string;
-  label: string;
-  project: string;
-}) => (
-  <p>
-    <a
-      rel="noopener noreferrer"
-      target="_blank"
-      className="group hover-underline-outer"
-      href={href}
-    >
-      <span className="hover-underline-inner">{label}</span>
-      <span className="sr-only"> — {project}</span>
-    </a>
-  </p>
-);
-
 const ProjectImage = ({
   img,
   alt,
@@ -171,23 +149,6 @@ const Projects = () => {
                     ))}
                   </div>
                 </div>
-
-                {/*
-                <div className="mb-4 flex flex-wrap [&_p]:mr-4 [&_p]:mb-2 [&_p]:last:mr-0">
-                  {article && (
-                    <ProjectLink
-                      href={article}
-                      label="Article"
-                      project={name}
-                    />
-                  )}
-                  {source && (
-                    <ProjectLink href={source} label="Code" project={name} />
-                  )}
-                  {demo && (
-                    <ProjectLink href={demo} label="Site" project={name} />
-                  )}
-                </div> */}
 
                 <div>{technologies && <TechPills items={technologies} />}</div>
               </div>

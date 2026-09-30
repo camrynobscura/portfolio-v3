@@ -2,6 +2,7 @@ import stReportImg from "@/public/project-st-report.png";
 import codelingoImg from "@/public/project-codelingo.png";
 import lastfmImg from "@/public/project-lastfm-match.png";
 import shadewalkerImg from "@/public/project-shadewalker.png";
+import wnbaArcImg from "@/public/project-wnba-arc.png";
 import { StaticImageData } from "next/image";
 
 export const site = {
@@ -41,7 +42,7 @@ export const experience: Experience[] = [
       "React",
     ],
     content: [
-      "I was the sole frontend developer at Smile Train, a global non-profit that provides free cleft lip and palate surgery to children. I built and maintained the UI across their domestic and international sites, abd helped scope a full site rebuild, working with an outside agency on the platform migration.",
+      "I was the sole frontend developer at Smile Train, a global non-profit that provides free cleft lip and palate surgery to children. I built and maintained the UI across their domestic and international sites, and helped scope a full site rebuild, working with an outside agency on the platform migration.",
       "I designed and built Smile Train's [2022 online annual report](https://annualreport.smiletrain.org/2022) and made an internal React app for our staff to help generate and standardize email signatures."
     ],
   },
@@ -121,19 +122,32 @@ export const projects: Project[] = [
   {
     name: "Shade Walker",
     description: [
-      "An NYC walking router that finds the shadiest path to get to your destination. You select shade priority to increase shade on your route by taking small detours.", "It uses NYC Open Data's live tree records (~900,000 trees) to derive shade scores for each block, and combines that with OpenStreetMap's sidewalk network to compute the routes.",
+      "An NYC walking router that finds the shadiest path to get to your destination. You select shade priority to increase shade on your route by taking small detours.", "It scores every block's shadiness using NYC Open Data's tree records and building heights, with each building's shadow computed from the sun's angle, then routes over OpenStreetMap's sidewalk network.",
     ],
     demo: "https://shadewalker.nyc/",
     technologies: ["Python", "TypeScript", "React", "FastAPI"],
+    source: "https://github.com/camrynobscura/shadewalker",
     img: shadewalkerImg,
-    alt: "Shade Walker's route screen, with a NYC map plotting the shadiest walking route in green against the fastest route in pink, and a side panel showing start and end addresses, a shade-priority selector, and route stats for distance, time, percent shaded, and tree count",
+    alt: "Shade Walker's route screen, with a NYC map plotting the shadiest walking route in green against the fastest route in pink, and a side panel showing start and end addresses, and shade-priority options (max, med, low, none) that each list the route's time, distance, and percent shaded",
+    visibility: "home",
+    time: "2026"
+  },{
+    name: "WNBA Arc",
+    description: [
+      "A WNBA analytics app that makes it easy to see when a player peaked, when they slumped, and how they compare to the rest of the league. Each season is colored on a heatmap against their career average, the league that year, or players at their position.", "It stores ESPN stats for all past and present WNBA players and updates the data daily during the regular season.",
+    ],
+    demo: "https://wnba-arc.netlify.app",
+    technologies: ["React", "TypeScript", "Node.js", "PostgreSQL"],
+    source: "https://github.com/camrynobscura/wnba-arc",
+    img: wnbaArcImg,
+    alt: "WNBA Arc's player page for A'ja Wilson, with a season-by-season heatmap of her stats, where each cell is colored red above and blue below her own career average",
     visibility: "home",
     time: "2026"
   },
   {
     name: "Last.fm Match",
     description: [
-      "A web app that scores two Last.fm user's musical compatibility and ranks the artists and tracks they share, using the Last.fm API.",
+      "A web app that scores two Last.fm users' musical compatibility and ranks the artists and tracks they share, using the Last.fm API.",
     ],
     demo: "https://lastfm-match.netlify.app/",
     technologies: ["React", "Vite", "SCSS"],
@@ -151,7 +165,7 @@ export const projects: Project[] = [
     technologies: ["React", "Tailwind", "Figma"],
     img: stReportImg,
     alt: "Topline stats from the annual report — 1.5M+ surgeries supported, 90+ countries served, and other key impact numbers",
-    visibility: "home",
+    visibility: "hidden",
     time: "2023"
   },
   {

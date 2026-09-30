@@ -26,7 +26,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Camryn Pearson",
-  jobTitle: "Designer & Developer",
+  jobTitle: "Software Engineer",
   url: "https://www.camrynpearson.com/",
   sameAs: [personalLinks.github, personalLinks.linkedin],
 };

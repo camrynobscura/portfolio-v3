@@ -9,7 +9,7 @@ export const site = {
   name: "Camryn Pearson",
   title: "Camryn Pearson — Software Engineer",
   description:
-    "Brooklyn-based software engineer building beautiful and accessible websites and apps with React, Next.js, Javascript, CSS/SCSS, and PostgreSQL.",
+    "Brooklyn-based software engineer building beautiful and accessible websites and apps with React, Next.js, JavaScript, CSS/SCSS, and PostgreSQL.",
 };
 
 export const personalLinks = {
@@ -35,7 +35,7 @@ export const experience: Experience[] = [
     link: "https://www.smiletrain.org",
     position: "Frontend Developer",
     technologies: [
-      "Javascript",
+      "JavaScript",
       "CSS/SCSS",
       "Drupal",
       "Figma",
@@ -52,14 +52,14 @@ export const experience: Experience[] = [
     link: "https://www.gracehopper.com/",
     position: "Student",
     technologies: [
-      "Javascript",
+      "JavaScript",
       "React",
       "Node.js",
       "PostgreSQL",
       "Express",
     ],
     content: [
-      "I spent 4 months in the Grace Hopper program at Fullstack Academy in NYC, studying fullstack software development. The program focused on Javascript, Node.js, React, Redux, Express, PostgreSQL, Sequelize, Mocha & Chai, and CSS.",
+      "I spent 4 months in the Grace Hopper program at Fullstack Academy in NYC, studying fullstack software development. The program focused on JavaScript, Node.js, React, Redux, Express, PostgreSQL, Sequelize, Mocha & Chai, and CSS.",
     ],
   },
   {
@@ -171,7 +171,7 @@ export const projects: Project[] = [
   {
     name: "Codelingo",
     description: [
-      "A Duolingo-like web app that quizzes you on your Javascript knowledge, and lets you compete with friends and earn points to climb a live leaderboard.",
+      "A Duolingo-like web app that quizzes you on your JavaScript knowledge, and lets you compete with friends and earn points to climb a live leaderboard.",
       "Built with a 4-person team — I led the visual design and front-end build.",
     ],
     source: "https://github.com/code-lingo/code-lingo",

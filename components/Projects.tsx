@@ -107,7 +107,7 @@ const Projects = () => {
                     {time}
                   </p>
 
-                  <div className="mb-2 flex items-center justify-between">
+                  <div className="mb-2 flex items-start justify-between">
                     <h3 className="mb-2">
                       {demo || source ? (
                         <a
@@ -124,7 +124,7 @@ const Projects = () => {
                     </h3>
                     {source && (
                       <a
-                        className="text-foreground hover:text-primary mb-2 transition-colors"
+                        className="text-foreground hover:text-primary mt-1.5 transition-colors"
                         href={source}
                         target="_blank"
                         rel="noopener noreferrer"

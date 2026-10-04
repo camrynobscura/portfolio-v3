@@ -132,13 +132,13 @@ export const projects: Project[] = [
     visibility: "home",
     time: "2026"
   },{
-    name: "WNBA Arc",
+    name: "Arc: Women's Basketball Analytics",
     description: [
       "A WNBA analytics app that makes it easy to see when a player peaked, when they slumped, and how they compare to the rest of the league. Each season is colored on a heatmap against their career average, the league that year, or players at their position.", "It stores ESPN stats for all past and present WNBA players and updates the data daily during the regular season.",
     ],
-    demo: "https://wnba-arc.netlify.app",
+    demo: "https://wbb-arc.netlify.app",
     technologies: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-    source: "https://github.com/camrynobscura/wnba-arc",
+    source: "https://github.com/camrynobscura/wbb-arc",
     img: wnbaArcImg,
     alt: "WNBA Arc's player page for A'ja Wilson, with a season-by-season heatmap of her stats, where each cell is colored red above and blue below her own career average",
     visibility: "home",

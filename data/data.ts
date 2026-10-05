@@ -2,7 +2,7 @@ import stReportImg from "@/public/project-st-report.png";
 import codelingoImg from "@/public/project-codelingo.png";
 import lastfmImg from "@/public/project-lastfm-match.png";
 import shadewalkerImg from "@/public/project-shadewalker.png";
-import wnbaArcImg from "@/public/project-wnba-arc.png";
+import wnbaArcImg from "@/public/project-arc.png";
 import { StaticImageData } from "next/image";
 
 export const site = {

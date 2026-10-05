@@ -140,7 +140,7 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Node.js", "PostgreSQL"],
     source: "https://github.com/camrynobscura/wbb-arc",
     img: wnbaArcImg,
-    alt: "WNBA Arc's player page for A'ja Wilson, with a season-by-season heatmap of her stats, where each cell is colored red above and blue below her own career average",
+    alt: "Arc's player page for A'ja Wilson, with a season-by-season heatmap of her stats, where each cell is colored red above and blue below her own career average",
     visibility: "home",
     time: "2026"
   },
